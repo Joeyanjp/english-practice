@@ -1,0 +1,678 @@
+{
+  "id": "unit_38",
+  "unitNumber": 38,
+  "title": "Unit 38 · 表达情绪、澄清观点与原因结果",
+  "subtitle": "Expressing Feelings, Clarifying Ideas & Too / Enough",
+  "accent": "en-GB",
+  "estimatedDays": "3–4 天（每天 30 分钟）",
+  "summary": "本单元精选自你 38 文件夹中的 PDF 作业与 150+ 张练习截图，去重后提炼出 36 句核心口语句 + 3 段英音分角色对话，并重点标记了你之前跟读标红的 4 个发音句和 7 个易错表达。",
+  "communicationPhrases": [
+    { "en": "She's disappointed with...", "zh": "她对……感到失望" },
+    { "en": "They're upset about...", "zh": "他们对……感到难过/不安" },
+    { "en": "I'm pleased with...", "zh": "我对……很满意" },
+    { "en": "He was hurt by...", "zh": "他被……伤害了" },
+    { "en": "I'm irritated with...", "zh": "我对……很恼火" },
+    { "en": "So you're saying...?", "zh": "所以你的意思是……？" },
+    { "en": "The point is (that)...", "zh": "关键在于……" },
+    { "en": "What I mean is...", "zh": "我的意思是……" },
+    { "en": "That's exactly what I mean!", "zh": "我正是这个意思！" }
+  ],
+  "vocabulary": [
+    { "word": "arrogant", "phonetic": "/ˈærəɡənt/", "zh": "傲慢的；自大的", "example": "I'm glad I'm not as arrogant as Todd." },
+    { "word": "disappointed", "phonetic": "/ˌdɪsəˈpɔɪntɪd/", "zh": "失望的", "example": "We can't go on holiday together, so we are all disappointed." },
+    { "word": "irritated", "phonetic": "/ˈɪrɪteɪtɪd/", "zh": "恼怒的；烦躁的", "example": "Sally is too irritated with her project to finish it." },
+    { "word": "annoy / annoying", "phonetic": "/əˈnɔɪ/", "zh": "使烦恼 / 烦人的", "example": "My co-worker steals my ideas all the time and it's quite annoying." },
+    { "word": "delightful", "phonetic": "/dɪˈlaɪtfəl/", "zh": "令人愉快的", "example": "Thanks so much for a delightful evening." },
+    { "word": "pleased", "phonetic": "/pliːzd/", "zh": "满意的；高兴的", "example": "Sofi is very pleased with what she has cooked." },
+    { "word": "fond of", "phonetic": "/fɒnd ɒv/", "zh": "喜欢；钟爱", "example": "I am very fond of our little holiday place by the sea." },
+    { "word": "keen on", "phonetic": "/kiːn ɒn/", "zh": "热衷于；很想做", "example": "I was keen on waking up at 9 a.m., but I was too sleepy." },
+    { "word": "tolerate", "phonetic": "/ˈtɒləreɪt/", "zh": "忍受；容忍", "example": "Their mother cannot tolerate cats in the house." },
+    { "word": "can't stand", "phonetic": "/kɑːnt stænd/", "zh": "无法忍受", "example": "She can't stand her new teacher and wants to change classes." },
+    { "word": "suitable", "phonetic": "/ˈsuːtəbəl/", "zh": "合适的", "example": "The room just wasn't suitable for twenty people." },
+    { "word": "pointless", "phonetic": "/ˈpɔɪntləs/", "zh": "毫无意义的", "example": "Talking to him is pointless because he doesn't listen." },
+    { "word": "helpful", "phonetic": "/ˈhelpfəl/", "zh": "有帮助的", "example": "Keira is a good listener and she gives helpful advice." },
+    { "word": "competitor", "phonetic": "/kəmˈpetɪtə/", "zh": "竞争对手", "example": "The company won't be able to keep up with its competitors." },
+    { "word": "value", "phonetic": "/ˈvæljuː/", "zh": "重视；珍视", "example": "Sofi really values her grandmother's advice about cooking." },
+    { "word": "enjoyable", "phonetic": "/ɪnˈdʒɔɪəbəl/", "zh": "令人享受的", "example": "I find it so relaxing and enjoyable reading in the park." }
+  ],
+  "items": [
+    {
+      "id": "u38_01",
+      "category": "pronunciation",
+      "categoryLabel": "发音标红重点",
+      "en": "I'm glad I'm not as arrogant as Todd.",
+      "zh": "我真庆幸自己没像托德那么傲慢。",
+      "cue": "表达庆幸自己不像同事托德那么傲慢",
+      "keywords": ["glad", "arrogant"],
+      "voice": "female",
+      "weakSpot": {
+        "type": "pronunciation",
+        "redWords": ["I'm glad I'm not", "arrogant", "Todd"],
+        "tip": "原跟读中 I'm glad I'm not、arrogant、Todd 标红。注意 arrogant 重音在首音节 /ˈærəɡənt/，英音 Todd 发 /tɒd/（短元音圆唇）。"
+      }
+    },
+    {
+      "id": "u38_02",
+      "category": "pronunciation",
+      "categoryLabel": "发音标红重点",
+      "en": "We're not as rude as he is, either.",
+      "zh": "我们也没有他那么粗鲁。",
+      "cue": "表达我们也没有像他那样没礼貌（句尾用 either）",
+      "keywords": ["rude", "either"],
+      "voice": "female",
+      "weakSpot": {
+        "type": "pronunciation",
+        "redWords": ["We're", "rude"],
+        "tip": "原跟读中 We're 和 rude 标红、not 标黄。英音 We're 读 /wɪə/，rude 元音饱满 /ruːd/，either 英音常读 /ˈaɪðə/。"
+      }
+    },
+    {
+      "id": "u38_03",
+      "category": "pronunciation",
+      "categoryLabel": "发音标红重点",
+      "en": "No one is working as hard as they should be.",
+      "zh": "没有一个人像他们应该的那样努力工作。",
+      "cue": "抱怨团队里没人像应有的那样努力工作",
+      "keywords": ["working", "should"],
+      "voice": "male",
+      "weakSpot": {
+        "type": "pronunciation",
+        "redWords": ["should"],
+        "tip": "原跟读中 should 标红、they/be 标黄。should 发短元音 /ʃʊd/（注意 l 不发音），不要拖成长音。"
+      }
+    },
+    {
+      "id": "u38_04",
+      "category": "pronunciation",
+      "categoryLabel": "发音标红重点",
+      "en": "This will make us as successful as our competitors, if not more successful.",
+      "zh": "这会让我们和竞争对手一样成功，甚至更成功。",
+      "cue": "说明这个做法会让我们至少和竞争对手一样成功",
+      "keywords": ["successful", "competitors"],
+      "voice": "male",
+      "weakSpot": {
+        "type": "pronunciation",
+        "redWords": ["This", "as", "competitors"],
+        "tip": "首轮跟读 This / as / competitors 标红。注意 competitors 重音在第二音节 /kəmˈpetɪtəz/，英音末尾不卷舌。"
+      }
+    },
+    {
+      "id": "u38_05",
+      "category": "mistake",
+      "categoryLabel": "错题薄弱巩固",
+      "en": "That's exactly what I mean!",
+      "zh": "我正是这个意思！",
+      "cue": "强烈赞同对方总结得没错：“我正是这个意思！”",
+      "keywords": ["exactly", "mean"],
+      "voice": "male",
+      "weakSpot": {
+        "type": "mistake",
+        "userOriginal": "原练习曾误选 is the point / we do",
+        "tip": "口语高频整块句：That's exactly what I mean!（不要拆开硬拼，直接整句条件反射说出来）。"
+      }
+    },
+    {
+      "id": "u38_06",
+      "category": "mistake",
+      "categoryLabel": "错题薄弱巩固",
+      "en": "Why are we doing this?",
+      "zh": "我们为什么要做这件事？",
+      "cue": "针对眼下正在推行的新决定，追问“我们为什么要这么做？”",
+      "keywords": ["Why", "doing"],
+      "voice": "female",
+      "weakSpot": {
+        "type": "mistake",
+        "userOriginal": "原练习曾误选 Why do you do this?",
+        "tip": "谈论当前正在发生或刚决定的安排，用现在进行时 Why are we doing this? 更自然。"
+      }
+    },
+    {
+      "id": "u38_07",
+      "category": "mistake",
+      "categoryLabel": "错题薄弱巩固",
+      "en": "The point is Todd never listens to us. We just have to be quiet and say yes to him.",
+      "zh": "关键在于托德从不听我们的。我们只能闭嘴顺着他。",
+      "cue": "点出问题核心：关键在于托德从不听大家意见",
+      "keywords": ["point", "listens"],
+      "voice": "female",
+      "weakSpot": {
+        "type": "mistake",
+        "userOriginal": "原练习曾误选 That's why",
+        "tip": "引出核心结论或重点时用 The point is (that)...；That's why 用于引出结果。"
+      }
+    },
+    {
+      "id": "u38_08",
+      "category": "mistake",
+      "categoryLabel": "错题薄弱巩固",
+      "en": "I find it so relaxing and enjoyable reading in the park on a sunny day.",
+      "zh": "我觉得在晴天去公园看书既放松又惬意。",
+      "cue": "表达晴天在公园读书让人很放松、很享受",
+      "keywords": ["relaxing", "enjoyable"],
+      "voice": "female",
+      "weakSpot": {
+        "type": "mistake",
+        "userOriginal": "原练习曾误选 am enjoying / enjoyed",
+        "tip": "and 前后词性要对称：relaxing（形容词）and enjoyable（形容词），描述事物的感受特性。"
+      }
+    },
+    {
+      "id": "u38_09",
+      "category": "mistake",
+      "categoryLabel": "错题薄弱巩固",
+      "en": "She is studying to be a doctor and has two years left.",
+      "zh": "她正在攻读医学准备当医生，还有两年毕业。",
+      "cue": "说明她现阶段正在学医，还剩两年",
+      "keywords": ["studying", "left"],
+      "voice": "female",
+      "weakSpot": {
+        "type": "mistake",
+        "userOriginal": "原练习曾误选 has studied",
+        "tip": "现阶段正在进行且有明确结束时间的学习项目，用现在进行时 is studying。"
+      }
+    },
+    {
+      "id": "u38_10",
+      "category": "mistake",
+      "categoryLabel": "错题薄弱巩固",
+      "en": "She had an uncomfortable experience in the focus group yesterday.",
+      "zh": "她昨天在焦点小组座谈会上有过一次很不舒服的经历。",
+      "cue": "转述玛格丽特昨天在座谈会上体验很不好",
+      "keywords": ["uncomfortable", "experience"],
+      "voice": "female",
+      "weakSpot": {
+        "type": "mistake",
+        "userOriginal": "原 Essay 作业写成了 He had a uncomfortable experience...",
+        "tip": "元音音素开头的词前一定要用 an：an uncomfortable experience；同时开口前注意代词性别 She。"
+      }
+    },
+    {
+      "id": "u38_11",
+      "category": "mistake",
+      "categoryLabel": "错题薄弱巩固",
+      "en": "There wasn't enough space for twenty people there.",
+      "zh": "那里的空间根本不够容纳二十个人。",
+      "cue": "说明房间空间不够二十个人待着",
+      "keywords": ["enough", "space"],
+      "voice": "male",
+      "weakSpot": {
+        "type": "mistake",
+        "userOriginal": "原 Essay 作业漏了介词：There wasn't enough space twenty people there.",
+        "tip": "记住固定搭配：enough + 名词 + for + 对象（enough space for twenty people）。"
+      }
+    },
+    {
+      "id": "u38_12",
+      "category": "clarifying",
+      "categoryLabel": "澄清与确认表达",
+      "en": "So you're saying we will not have any help?",
+      "zh": "所以你的意思是，我们不会有任何人帮忙了？",
+      "cue": "向老板确认：“所以你的意思是我们不会有任何帮手？”",
+      "keywords": ["saying", "help"],
+      "voice": "male"
+    },
+    {
+      "id": "u38_13",
+      "category": "clarifying",
+      "categoryLabel": "澄清与确认表达",
+      "en": "His plane is an hour late, but the point is that he will arrive at the same time as everyone else.",
+      "zh": "他的飞机晚点了一小时，但重点是他会和其他人同一时间到达。",
+      "cue": "先说航班晚点一小时，再用 the point is that 转折说明不耽误事",
+      "keywords": ["plane", "point"],
+      "voice": "male"
+    },
+    {
+      "id": "u38_14",
+      "category": "clarifying",
+      "categoryLabel": "澄清与确认表达",
+      "en": "So, do you mean we have to finish the work by Friday?",
+      "zh": "那么，你的意思是我们必须在周五前完成这项工作吗？",
+      "cue": "礼貌确认截止日期是不是周五前完成",
+      "keywords": ["mean", "Friday"],
+      "voice": "male"
+    },
+    {
+      "id": "u38_15",
+      "category": "clarifying",
+      "categoryLabel": "澄清与确认表达",
+      "en": "The company won't be able to keep up with its competitors if we cut the budget.",
+      "zh": "如果我们削减预算，公司将无法跟上竞争对手的步伐。",
+      "cue": "表达削减预算会导致公司落后于竞争对手（keep up with）",
+      "keywords": ["keep up", "budget"],
+      "voice": "male"
+    },
+    {
+      "id": "u38_16",
+      "category": "clarifying",
+      "categoryLabel": "澄清与确认表达",
+      "en": "What is meant by market research? It means asking customers what they want.",
+      "zh": "“市场调研”是什么意思？就是询问顾客他们想要什么。",
+      "cue": "解释“市场调研”就是问客户需要什么",
+      "keywords": ["market research", "customers"],
+      "voice": "female"
+    },
+    {
+      "id": "u38_17",
+      "category": "feelings",
+      "categoryLabel": "表达情绪与好恶",
+      "en": "I love studying Chinese history and I am fascinated by the stories.",
+      "zh": "我喜欢研究中国历史，而且被那些故事深深吸引。",
+      "cue": "表达喜欢历史并对里面的故事着迷（be fascinated by）",
+      "keywords": ["history", "fascinated"],
+      "voice": "female"
+    },
+    {
+      "id": "u38_18",
+      "category": "feelings",
+      "categoryLabel": "表达情绪与好恶",
+      "en": "Everyone is annoyed that the street is so loud no one can sleep well.",
+      "zh": "街道吵得没人能睡好觉，大家都很恼火。",
+      "cue": "抱怨街上太吵导致睡不好，大家都很烦（be annoyed）",
+      "keywords": ["annoyed", "sleep"],
+      "voice": "male"
+    },
+    {
+      "id": "u38_19",
+      "category": "feelings",
+      "categoryLabel": "表达情绪与好恶",
+      "en": "She can't stand her new teacher and wants to change classes.",
+      "zh": "她受不了她的新老师，想换班。",
+      "cue": "表达受不了新老师、想换班（can't stand）",
+      "keywords": ["stand", "change"],
+      "voice": "female"
+    },
+    {
+      "id": "u38_20",
+      "category": "feelings",
+      "categoryLabel": "表达情绪与好恶",
+      "en": "The whole family is sick, so we can't go on holiday together. We are all disappointed.",
+      "zh": "全家人都生病了，所以我们不能一起去度假了。大家都很失望。",
+      "cue": "说明因生病取消全家度假，大家都很失望",
+      "keywords": ["holiday", "disappointed"],
+      "voice": "female"
+    },
+    {
+      "id": "u38_21",
+      "category": "feelings",
+      "categoryLabel": "表达情绪与好恶",
+      "en": "My co-worker steals my ideas all the time and it's quite annoying.",
+      "zh": "我的同事总是窃取我的点子，这挺让人恼火的。",
+      "cue": "吐槽同事老是抢走自己的点子，很烦人",
+      "keywords": ["co-worker", "annoying"],
+      "voice": "male"
+    },
+    {
+      "id": "u38_22",
+      "category": "feelings",
+      "categoryLabel": "表达情绪与好恶",
+      "en": "I am very fond of our little holiday place by the sea.",
+      "zh": "我非常喜欢我们海边那个小小的度假屋。",
+      "cue": "用 be fond of 表达很喜欢海边的度假小房子",
+      "keywords": ["fond", "sea"],
+      "voice": "female"
+    },
+    {
+      "id": "u38_23",
+      "category": "feelings",
+      "categoryLabel": "表达情绪与好恶",
+      "en": "The children get sick from cats, so their mother cannot tolerate cats in the house.",
+      "zh": "孩子们接触猫会过敏生病，所以妈妈无法容忍家里养猫。",
+      "cue": "用 tolerate 表达妈妈无法容忍家里有猫",
+      "keywords": ["tolerate", "house"],
+      "voice": "female"
+    },
+    {
+      "id": "u38_24",
+      "category": "feelings",
+      "categoryLabel": "表达情绪与好恶",
+      "en": "Sofi is very pleased with what she has cooked.",
+      "zh": "索菲对自己做的菜非常满意。",
+      "cue": "用 be pleased with 表达索菲对自己做的菜很满意",
+      "keywords": ["pleased", "cooked"],
+      "voice": "female"
+    },
+    {
+      "id": "u38_25",
+      "category": "feelings",
+      "categoryLabel": "表达情绪与好恶",
+      "en": "Are you fed up enough to find something else? Yes, I can't stand it.",
+      "zh": "你已经受够了、打算换份工作了吗？是的，我受不了了。",
+      "cue": "问对方是不是受够了这份工作打算另寻出路，并回答受不了了",
+      "keywords": ["fed up", "stand"],
+      "voice": "male"
+    },
+    {
+      "id": "u38_26",
+      "category": "feelings",
+      "categoryLabel": "表达情绪与好恶",
+      "en": "Sofi really values her grandmother's advice about cooking.",
+      "zh": "索菲非常珍视奶奶关于烹饪的建议。",
+      "cue": "用 value 表达非常看重奶奶给的做菜建议",
+      "keywords": ["values", "advice"],
+      "voice": "female"
+    },
+    {
+      "id": "u38_27",
+      "category": "too_enough",
+      "categoryLabel": "Too / Enough 句型",
+      "en": "It was too loud to hear anyone, and I was too tired to speak at the end.",
+      "zh": "当时太吵了根本听不清任何人说话，到最后我累得都说不出话了。",
+      "cue": "用 too...to 描述现场太吵听不清、最后太累说不出话",
+      "keywords": ["loud", "tired"],
+      "voice": "female"
+    },
+    {
+      "id": "u38_28",
+      "category": "too_enough",
+      "categoryLabel": "Too / Enough 句型",
+      "en": "The instructions weren't clear enough to understand, so I didn't know what to do.",
+      "zh": "说明不够清楚，让人看不懂，所以我不知道该做什么。",
+      "cue": "用 not clear enough to 表达指令不够清晰、不知道该干嘛",
+      "keywords": ["instructions", "clear enough"],
+      "voice": "female"
+    },
+    {
+      "id": "u38_29",
+      "category": "too_enough",
+      "categoryLabel": "Too / Enough 句型",
+      "en": "The waiter is not fast enough to serve all the customers. We need an extra waiter!",
+      "zh": "这位服务员动作不够快，照顾不过来所有客人。我们需要再加一名服务员！",
+      "cue": "说服务员不够快、忙不过来，需要再加人手",
+      "keywords": ["fast enough", "extra"],
+      "voice": "male"
+    },
+    {
+      "id": "u38_30",
+      "category": "too_enough",
+      "categoryLabel": "Too / Enough 句型",
+      "en": "My new laptop is light enough to carry anywhere.",
+      "zh": "我的新笔记本电脑足够轻，带到哪儿都方便。",
+      "cue": "用 light enough to 夸新笔记本很轻便",
+      "keywords": ["laptop", "light enough"],
+      "voice": "male"
+    },
+    {
+      "id": "u38_31",
+      "category": "too_enough",
+      "categoryLabel": "Too / Enough 句型",
+      "en": "Daniel is too tired to go to the cinema with us tonight.",
+      "zh": "丹尼尔太累了，今晚不能和我们去看电影了。",
+      "cue": "说丹尼尔太累了今晚去不了电影院",
+      "keywords": ["tired", "cinema"],
+      "voice": "female"
+    },
+    {
+      "id": "u38_32",
+      "category": "too_enough",
+      "categoryLabel": "Too / Enough 句型",
+      "en": "Sally is too irritated with her project, so she's not going to finish it.",
+      "zh": "萨莉对她的项目太烦躁了，所以她不打算做完了。",
+      "cue": "说萨莉被项目搞得很烦躁，不想完成了",
+      "keywords": ["irritated", "project"],
+      "voice": "female"
+    },
+    {
+      "id": "u38_33",
+      "category": "vocab_sentence",
+      "categoryLabel": "形容词与高频地道句",
+      "en": "Thanks so much for a delightful evening. We really enjoyed the food and the company.",
+      "zh": "非常感谢这令人愉快的一晚。我们很享受美食和陪伴。",
+      "cue": "聚会结束礼貌致谢：感谢愉快的夜晚、美食和陪伴",
+      "keywords": ["delightful", "company"],
+      "voice": "female"
+    },
+    {
+      "id": "u38_34",
+      "category": "vocab_sentence",
+      "categoryLabel": "形容词与高频地道句",
+      "en": "Talking to him is pointless because he doesn't listen.",
+      "zh": "跟他谈话毫无意义，因为他根本不听。",
+      "cue": "用 pointless 说跟某人沟通白费口舌，他不听",
+      "keywords": ["pointless", "listen"],
+      "voice": "male"
+    },
+    {
+      "id": "u38_35",
+      "category": "vocab_sentence",
+      "categoryLabel": "形容词与高频地道句",
+      "en": "I stayed up late last night working on my computer. I fixed it, but I'm sleepy.",
+      "zh": "昨晚我熬夜修电脑了。虽然修好了，但我现在好困。",
+      "cue": "说昨晚熬夜修电脑修好了，但现在很困",
+      "keywords": ["stayed up", "sleepy"],
+      "voice": "male"
+    },
+    {
+      "id": "u38_36",
+      "category": "vocab_sentence",
+      "categoryLabel": "形容词与高频地道句",
+      "en": "The second test is not as difficult as the first one. The first one was impossible!",
+      "zh": "第二次测试没第一次那么难。第一次简直难到不可能！",
+      "cue": "用 not as difficult as 对比两次测试的难度",
+      "keywords": ["difficult", "impossible"],
+      "voice": "female"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "u38_d1",
+      "title": "对话 1 · 餐厅换菜单：澄清与确认意思",
+      "scene": "Joon 问经理 Ada 为什么要更换新菜单，练习职场高频确认句型（The point is / So you're saying / What I mean is）。",
+      "lines": [
+        {
+          "id": "u38_d1_01",
+          "speaker": "Joon",
+          "voice": "male",
+          "en": "Why are we changing our menu?",
+          "zh": "我们为什么要换菜单？",
+          "rolePrompt": "直接发问：我们为什么要更换菜单？"
+        },
+        {
+          "id": "u38_d1_02",
+          "speaker": "Ada",
+          "voice": "female",
+          "en": "The point is to give our customers different Italian dishes to choose from.",
+          "zh": "重点是给顾客提供更多不同的意大利菜品来选择。",
+          "rolePrompt": "用 The point is 说明目的是给顾客更多意大利菜选择"
+        },
+        {
+          "id": "u38_d1_03",
+          "speaker": "Joon",
+          "voice": "male",
+          "en": "So you're saying we need to learn how to cook these new recipes?",
+          "zh": "所以你的意思是，我们需要学做这些新菜谱？",
+          "rolePrompt": "用 So you're saying 确认是不是要学新菜谱"
+        },
+        {
+          "id": "u38_d1_04",
+          "speaker": "Ada",
+          "voice": "female",
+          "en": "That's exactly right. Oh, and the dishes will also be family style.",
+          "zh": "完全正确。哦，而且菜品也会做成家庭分享式的。",
+          "rolePrompt": "肯定对方，并补充说菜品会做成家庭分享式（family style）"
+        },
+        {
+          "id": "u38_d1_05",
+          "speaker": "Joon",
+          "voice": "male",
+          "en": "What do you mean by family style?",
+          "zh": "你说的“家庭分享式”是什么意思？",
+          "rolePrompt": "追问“family style”具体指什么"
+        },
+        {
+          "id": "u38_d1_06",
+          "speaker": "Ada",
+          "voice": "female",
+          "en": "What I mean is that we will make large dishes like lasagne and serve a big plate for a family to share.",
+          "zh": "我的意思是，我们会做像千层面这样的大份菜，端一大盘给一家人分着吃。",
+          "rolePrompt": "用 What I mean is 解释会做大份菜端一大盘供一家人分享"
+        },
+        {
+          "id": "u38_d1_07",
+          "speaker": "Joon",
+          "voice": "male",
+          "en": "I guess our customers can have more choices and a lot more food!",
+          "zh": "我猜顾客就能有更多选择、吃到更多食物了！",
+          "rolePrompt": "回应说那样顾客会有更多选择和更多分量"
+        },
+        {
+          "id": "u38_d1_08",
+          "speaker": "Ada",
+          "voice": "female",
+          "en": "Yes, and this means we can save time and money by making large family dishes.",
+          "zh": "是的，而且这意味着做大份家庭菜也能帮我们省时间省钱。",
+          "rolePrompt": "补充说这样也能省时省钱"
+        }
+      ]
+    },
+    {
+      "id": "u38_d2",
+      "title": "对话 2 · 餐厅用餐反馈：礼貌吐槽与形容词",
+      "scene": "餐厅员工 Nadi 询问顾客用餐体验，练习用 delightful, healthy, dirty, careful, comfortable, suitable 给出具体反馈。",
+      "lines": [
+        {
+          "id": "u38_d2_01",
+          "speaker": "Nadi",
+          "voice": "female",
+          "en": "Sir, how was your meal?",
+          "zh": "先生，您这顿饭吃得怎么样？",
+          "rolePrompt": "礼貌询问顾客用餐感受"
+        },
+        {
+          "id": "u38_d2_02",
+          "speaker": "Customer",
+          "voice": "male",
+          "en": "Well, the service was delightful.",
+          "zh": "嗯，服务倒是非常令人愉快。",
+          "rolePrompt": "先礼貌肯定服务很好（delightful）"
+        },
+        {
+          "id": "u38_d2_03",
+          "speaker": "Nadi",
+          "voice": "female",
+          "en": "What did you think about the food?",
+          "zh": "您觉得菜品怎么样？",
+          "rolePrompt": "继续询问对食物的看法"
+        },
+        {
+          "id": "u38_d2_04",
+          "speaker": "Customer",
+          "voice": "male",
+          "en": "It wasn't very healthy.",
+          "zh": "菜品不太健康。",
+          "rolePrompt": "委婉表示菜品不够健康"
+        },
+        {
+          "id": "u38_d2_05",
+          "speaker": "Nadi",
+          "voice": "female",
+          "en": "Really? Oh, I'm sorry.",
+          "zh": "真的吗？哦，非常抱歉。",
+          "rolePrompt": "表示惊讶并道歉"
+        },
+        {
+          "id": "u38_d2_06",
+          "speaker": "Customer",
+          "voice": "male",
+          "en": "There was dirt on the table, and even the plates were a little dirty. I don't think the chef was very careful.",
+          "zh": "桌子上有灰尘，连盘子都有点脏。我觉得厨师不太细心。",
+          "rolePrompt": "指出桌上有灰、盘子有点脏，厨师不够细心"
+        },
+        {
+          "id": "u38_d2_07",
+          "speaker": "Nadi",
+          "voice": "female",
+          "en": "Did you like anything?",
+          "zh": "那有没有您觉得还不错的地方？",
+          "rolePrompt": "试探着问有没有喜欢的地方"
+        },
+        {
+          "id": "u38_d2_08",
+          "speaker": "Customer",
+          "voice": "male",
+          "en": "Well, my chair was comfortable.",
+          "zh": "呃，我的椅子挺舒服的。",
+          "rolePrompt": "幽默地回答只有椅子挺舒服"
+        },
+        {
+          "id": "u38_d2_09",
+          "speaker": "Nadi",
+          "voice": "female",
+          "en": "I guess we could say that the night wasn't a big success.",
+          "zh": "看来今晚算不上一次很成功的体验。",
+          "rolePrompt": "无奈总结今晚不太成功"
+        },
+        {
+          "id": "u38_d2_10",
+          "speaker": "Customer",
+          "voice": "male",
+          "en": "Sorry, but the menu wasn't suitable for an Italian restaurant.",
+          "zh": "不好意思，不过这份菜单确实不适合一家意大利餐厅。",
+          "rolePrompt": "礼貌指出菜单不适合意大利餐厅（suitable）"
+        }
+      ]
+    },
+    {
+      "id": "u38_d3",
+      "title": "对话 3 · 职场压力：削减预算与沟通分歧",
+      "scene": "基于 Unit 38 核心剧情：Todd 要求削减人手和调研预算，Marco 与同事确认要求并表达担忧。",
+      "lines": [
+        {
+          "id": "u38_d3_01",
+          "speaker": "Todd",
+          "voice": "male",
+          "en": "You can do all the work! It's not necessary to have more people.",
+          "zh": "你们完全能干完所有活！没必要再加人了。",
+          "rolePrompt": "强硬表示团队能自己干完，不需要加人"
+        },
+        {
+          "id": "u38_d3_02",
+          "speaker": "Marco",
+          "voice": "female",
+          "en": "So you're saying we will not have any help?",
+          "zh": "所以你的意思是，我们不会有任何人帮忙？",
+          "rolePrompt": "用 So you're saying 确认是不是没有任何帮手"
+        },
+        {
+          "id": "u38_d3_03",
+          "speaker": "Todd",
+          "voice": "male",
+          "en": "That's right. And I'm also cutting the market research budget.",
+          "zh": "没错。而且我还要削减市场调研预算。",
+          "rolePrompt": "确认并宣布要削减市场调研预算"
+        },
+        {
+          "id": "u38_d3_04",
+          "speaker": "Marco",
+          "voice": "female",
+          "en": "Why are we doing this? We won't be able to keep up with our competitors.",
+          "zh": "我们为什么要这么做？这样我们会跟不上竞争对手的。",
+          "rolePrompt": "追问原因，并警告会落后于竞争对手"
+        },
+        {
+          "id": "u38_d3_05",
+          "speaker": "Todd",
+          "voice": "male",
+          "en": "Because the company needs to save money. You all need to finish the work by Friday.",
+          "zh": "因为公司需要省钱。你们都必须在周五前把工作做完。",
+          "rolePrompt": "回答是为了省钱，并要求周五前完成"
+        },
+        {
+          "id": "u38_d3_06",
+          "speaker": "Marco",
+          "voice": "female",
+          "en": "So, do you mean we have to test the products ourselves too?",
+          "zh": "那么，你的意思是我们还得自己测试产品吗？",
+          "rolePrompt": "用 do you mean 确认是否还要自己测试产品"
+        },
+        {
+          "id": "u38_d3_07",
+          "speaker": "Todd",
+          "voice": "male",
+          "en": "That's exactly what I mean!",
+          "zh": "我正是这个意思！",
+          "rolePrompt": "果断确认：我正是这个意思！"
+        }
+      ]
+    }
+  ]
+}

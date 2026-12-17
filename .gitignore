@@ -1,0 +1,9 @@
+/node_modules/
+/.cache_tts/
+/audio/
+/commute_mp3/
+/data/
+/web/
+*.log
+.DS_Store
+Thumbs.db

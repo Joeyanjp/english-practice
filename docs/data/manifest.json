@@ -1,0 +1,55 @@
+{
+  "appTitle": "英音听说巩固训练器",
+  "accent": "British English (RP)",
+  "dailyGoalMinutes": 30,
+  "units": [
+    {
+      "id": "unit_38",
+      "unitNumber": 38,
+      "title": "Unit 38 · 表达情绪、澄清观点与原因结果",
+      "subtitle": "Expressing Feelings, Clarifying Ideas & Too / Enough",
+      "file": "data/units/unit_38.json",
+      "itemCount": 36,
+      "dialogueCount": 3,
+      "weakSpotCount": 11,
+      "commuteTracks": [
+        {
+          "title": "01 磨耳朵跟读版（慢速+常速+中文+留白跟读）",
+          "file": "commute_mp3/Unit38_01_磨耳朵跟读版.mp3"
+        },
+        {
+          "title": "02 中英快反测试版（中文提示+4秒思考+英音答案）",
+          "file": "commute_mp3/Unit38_02_中英快反测试版.mp3"
+        },
+        {
+          "title": "03 场景对话精听版（三段英音分角色对话）",
+          "file": "commute_mp3/Unit38_03_对话精听版.mp3"
+        }
+      ]
+    },
+    {
+      "id": "unit_39",
+      "unitNumber": 39,
+      "title": "Unit 39 · 公司架构、销售汇报与状态动词",
+      "subtitle": "Corporations, Sales Presentations & Stative Verbs",
+      "file": "data/units/unit_39.json",
+      "itemCount": 24,
+      "dialogueCount": 3,
+      "weakSpotCount": 4,
+      "commuteTracks": [
+        {
+          "title": "01 磨耳朵跟读版（慢速+常速+中文+留白跟读）",
+          "file": "commute_mp3/Unit39_01_磨耳朵跟读版.mp3"
+        },
+        {
+          "title": "02 中英快反测试版（中文提示+4秒思考+英音答案）",
+          "file": "commute_mp3/Unit39_02_中英快反测试版.mp3"
+        },
+        {
+          "title": "03 场景对话精听版（三段英音分角色对话）",
+          "file": "commute_mp3/Unit39_03_对话精听版.mp3"
+        }
+      ]
+    }
+  ]
+}

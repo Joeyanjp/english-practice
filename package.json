@@ -1,0 +1,13 @@
+{
+  "name": "wall-street-english-trainer",
+  "version": "1.0.0",
+  "description": "British English Listening & Speaking Trainer built from Wall Street English coursework",
+  "type": "module",
+  "scripts": {
+    "generate-audio": "node scripts/generate_audio.mjs",
+    "serve": "node scripts/serve.mjs"
+  },
+  "dependencies": {
+    "msedge-tts": "^2.0.4"
+  }
+}

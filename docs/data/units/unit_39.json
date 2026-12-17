@@ -1,0 +1,342 @@
+{
+  "id": "unit_39",
+  "unitNumber": 39,
+  "title": "Unit 39 · 公司架构、销售汇报与状态动词",
+  "subtitle": "Corporations, Sales Presentations & Stative Verbs",
+  "accent": "en-GB",
+  "estimatedDays": "2–3 天（每天 30 分钟）",
+  "summary": "本单元整理自你 38 文件夹中混放的 5 份 Unit 39 Lesson 2 PDF 与 1 张词汇截图，重点练商务职场词汇、销售数据汇报、道歉/合同沟通，以及状态动词（feel/look/hear/taste/think/see）在一般时与进行时中的口语区别。",
+  "communicationPhrases": [
+    { "en": "Do you have a minute?", "zh": "你现在有空聊一分钟吗？" },
+    { "en": "Sorry, what do you mean?", "zh": "抱歉，你是什么意思？" },
+    { "en": "Please take a look at this chart.", "zh": "请看一下这张图表。" },
+    { "en": "In my opinion...", "zh": "在我看来……" },
+    { "en": "I completely disagree.", "zh": "我完全不同意。" },
+    { "en": "I think that's a bad idea.", "zh": "我觉得那是个糟糕的主意。" },
+    { "en": "I look forward to hearing from you.", "zh": "期待您的回复。" }
+  ],
+  "vocabulary": [
+    { "word": "corporation", "phonetic": "/ˌkɔːpəˈreɪʃən/", "zh": "大公司；企业集团", "example": "What kind of corporation is this?" },
+    { "word": "manufacturer", "phonetic": "/ˌmænjʊˈfæktʃərə/", "zh": "制造商；生产商", "example": "We make things, so we're a manufacturer." },
+    { "word": "organizational chart", "phonetic": "/ˌɔːɡənaɪˈzeɪʃənəl tʃɑːt/", "zh": "组织架构图", "example": "It's an organizational chart with the CEO at the top." },
+    { "word": "appliance", "phonetic": "/əˈplaɪəns/", "zh": "家用电器", "example": "The flood delayed our manufacturing of appliances." },
+    { "word": "financial services", "phonetic": "/faɪˈnænʃəl ˈsɜːvɪsɪz/", "zh": "金融服务", "example": "We have talked to our financial services department." },
+    { "word": "contract", "phonetic": "/ˈkɒntrækt/", "zh": "合同；契约", "example": "I hope we can continue with the contract." },
+    { "word": "effective", "phonetic": "/ɪˈfektɪv/", "zh": "有效的", "example": "The accounting department are looking for more effective ways." },
+    { "word": "brand", "phonetic": "/brænd/", "zh": "品牌", "example": "I believe other brands now seem cooler than ours." },
+    { "word": "delay", "phonetic": "/dɪˈleɪ/", "zh": "延误；推迟", "example": "Unfortunately, we need to delay the delivery by three days." },
+    { "word": "panic", "phonetic": "/ˈpænɪk/", "zh": "惊慌；恐慌", "example": "No, you're fine. No need to panic." },
+    { "word": "stew", "phonetic": "/stjuː/", "zh": "炖菜", "example": "I'm tasting your stew. It tastes wonderful." },
+    { "word": "proud", "phonetic": "/praʊd/", "zh": "自豪的", "example": "Well, you should feel really proud of yourself." }
+  ],
+  "items": [
+    {
+      "id": "u39_01",
+      "category": "mistake",
+      "categoryLabel": "错题薄弱巩固",
+      "en": "He believes that other brands now seem cooler than ours.",
+      "zh": "他认为其他品牌现在看起来比我们的更酷。",
+      "cue": "转述 Marco 的观点：其他品牌现在看起来比我们的更酷",
+      "keywords": ["believes", "cooler"],
+      "voice": "male",
+      "weakSpot": {
+        "type": "mistake",
+        "userOriginal": "原 ShortAnswers 作业漏了三单：He believe other brands...",
+        "tip": "开口讲第三人称单数时，动词结尾 s/es 一定要发清晰：He believes /bɪˈliːvz/。"
+      }
+    },
+    {
+      "id": "u39_02",
+      "category": "mistake",
+      "categoryLabel": "错题薄弱巩固",
+      "en": "Unfortunately, we need to delay the delivery by three days.",
+      "zh": "很遗憾，我们需要将交货期推迟三天。",
+      "cue": "向客户致歉说明交货需要推迟三天（来自你的 letter.txt）",
+      "keywords": ["delay", "delivery"],
+      "voice": "male",
+      "weakSpot": {
+        "type": "mistake",
+        "userOriginal": "原 letter.txt 写了 delay the delivery 3 days（漏了介词 by）",
+        "tip": "推迟了多长时间，固定用 delay something by + 时间（by three days）。"
+      }
+    },
+    {
+      "id": "u39_03",
+      "category": "mistake",
+      "categoryLabel": "错题薄弱巩固",
+      "en": "We will try our best to deliver the order as soon as possible.",
+      "zh": "我们会尽全力尽快交付这批订单。",
+      "cue": "承诺会尽最大努力尽快发货（注意动词 deliver 与名词 delivery）",
+      "keywords": ["deliver", "possible"],
+      "voice": "male",
+      "weakSpot": {
+        "type": "mistake",
+        "userOriginal": "原 letter.txt 写了 try out best to delivery the order",
+        "tip": "区分词性：deliver（动词，交付）vs delivery（名词，交货）；try our best。"
+      }
+    },
+    {
+      "id": "u39_04",
+      "category": "mistake",
+      "categoryLabel": "错题薄弱巩固",
+      "en": "We will start as soon as the machines are ready.",
+      "zh": "机器一准备好，我们就会马上开工。",
+      "cue": "告诉客户机器一就绪就会立刻开始生产",
+      "keywords": ["machines", "ready"],
+      "voice": "female",
+      "weakSpot": {
+        "type": "mistake",
+        "userOriginal": "原 letter.txt 写了 the machine are ready（单复数不一致）",
+        "tip": "主谓单复数一致：the machines are ready（复数配 are）。"
+      }
+    },
+    {
+      "id": "u39_05",
+      "category": "business",
+      "categoryLabel": "公司与职场表达",
+      "en": "Do you have a minute? Please come into my office.",
+      "zh": "你现在有空吗？请进我办公室一下。",
+      "cue": "叫同事进办公室聊一分钟",
+      "keywords": ["minute", "office"],
+      "voice": "male"
+    },
+    {
+      "id": "u39_06",
+      "category": "business",
+      "categoryLabel": "公司与职场表达",
+      "en": "CEO stands for Chief Executive Officer and is usually the highest position in a company.",
+      "zh": "CEO 代表首席执行官，通常是公司里的最高职位。",
+      "cue": "用 stands for 解释 CEO 的含义和地位",
+      "keywords": ["stands for", "highest"],
+      "voice": "female"
+    },
+    {
+      "id": "u39_07",
+      "category": "business",
+      "categoryLabel": "公司与职场表达",
+      "en": "We make things and have many factories, so we're a factory-based manufacturer.",
+      "zh": "我们生产产品而且有很多工厂，所以我们是一家以工厂为基础的制造商。",
+      "cue": "介绍公司是一家拥有多家工厂的制造商",
+      "keywords": ["factories", "manufacturer"],
+      "voice": "female"
+    },
+    {
+      "id": "u39_08",
+      "category": "business",
+      "categoryLabel": "公司与职场表达",
+      "en": "The accounting department are looking for more effective ways to create their financial reports.",
+      "zh": "财务部门正在寻找更高效的方法来制作财务报表。",
+      "cue": "说明财务部正在找更高效的办法做财务报告",
+      "keywords": ["accounting", "effective"],
+      "voice": "female"
+    },
+    {
+      "id": "u39_09",
+      "category": "business",
+      "categoryLabel": "公司与职场表达",
+      "en": "Sales are OK, but our manufacturer is having problems in the factory.",
+      "zh": "销售情况还行，但我们的制造商在工厂那边出了点问题。",
+      "cue": "汇报说销售还行，但制造商的工厂遇到了问题",
+      "keywords": ["Sales", "manufacturer"],
+      "voice": "male"
+    },
+    {
+      "id": "u39_10",
+      "category": "business",
+      "categoryLabel": "公司与职场表达",
+      "en": "As you can see from the sales chart, our sales have gone down this year.",
+      "zh": "正如大家从销售图表上看到的，今年我们的销售额下降了。",
+      "cue": "开会汇报数据：指着图表说今年销售额下滑了",
+      "keywords": ["chart", "gone down"],
+      "voice": "male"
+    },
+    {
+      "id": "u39_11",
+      "category": "business",
+      "categoryLabel": "公司与职场表达",
+      "en": "Last year we were doing very well, but this year we are behind our competitors.",
+      "zh": "去年我们做得非常好，但今年我们落后于竞争对手了。",
+      "cue": "对比去年业绩很好、今年落后于竞争对手",
+      "keywords": ["doing very well", "behind"],
+      "voice": "male"
+    },
+    {
+      "id": "u39_12",
+      "category": "business",
+      "categoryLabel": "公司与职场表达",
+      "en": "I completely disagree. Every member of the team is working very hard.",
+      "zh": "我完全不同意。团队里的每个成员都在非常努力地工作。",
+      "cue": "坚定反驳对方，为团队辩护说大家都很努力",
+      "keywords": ["disagree", "member"],
+      "voice": "male"
+    },
+    {
+      "id": "u39_13",
+      "category": "business",
+      "categoryLabel": "公司与职场表达",
+      "en": "I think that's a bad idea. Saving money will make our sales problem worse.",
+      "zh": "我觉得那是个坏主意。省钱只会让我们的销售问题更严重。",
+      "cue": "表达不同意见：一味省钱会让销售问题雪上加霜",
+      "keywords": ["bad idea", "worse"],
+      "voice": "male"
+    },
+    {
+      "id": "u39_14",
+      "category": "business",
+      "categoryLabel": "公司与职场表达",
+      "en": "There was a flood at our factory, which has delayed our manufacturing of appliances.",
+      "zh": "我们工厂遭遇了洪水，这延误了我们的家电生产。",
+      "cue": "向客户解释工厂发水灾延误了家电生产",
+      "keywords": ["flood", "appliances"],
+      "voice": "male"
+    },
+    {
+      "id": "u39_15",
+      "category": "business",
+      "categoryLabel": "公司与职场表达",
+      "en": "The good news is that our machines are now fixed, so we can start making appliances again.",
+      "zh": "好消息是我们的机器现在修好了，可以重新开始生产家电了。",
+      "cue": "用 The good news is 报喜：机器修好了、恢复生产",
+      "keywords": ["good news", "fixed"],
+      "voice": "male"
+    },
+    {
+      "id": "u39_16",
+      "category": "business",
+      "categoryLabel": "公司与职场表达",
+      "en": "I hope we can continue with the contract. I look forward to hearing from you.",
+      "zh": "我希望我们能继续履行这份合同。期待您的回复。",
+      "cue": "商务沟通收尾：希望继续合作并期待回复",
+      "keywords": ["contract", "forward"],
+      "voice": "male"
+    },
+    {
+      "id": "u39_17",
+      "category": "stative",
+      "categoryLabel": "状态动词与进行时对比",
+      "en": "I'm tasting your stew right now. It tastes wonderful!",
+      "zh": "我现在正在尝你的炖菜。尝起来太棒了！",
+      "cue": "对比动作（正在尝）和状态（尝起来很棒）",
+      "keywords": ["tasting", "tastes"],
+      "voice": "male"
+    },
+    {
+      "id": "u39_18",
+      "category": "stative",
+      "categoryLabel": "状态动词与进行时对比",
+      "en": "I'm not feeling well today, though I usually feel good doing this.",
+      "zh": "我今天感觉不太舒服，尽管平时做这个我都感觉挺好的。",
+      "cue": "说今天身体/状态不舒服（I'm not feeling well）",
+      "keywords": ["feeling well", "usually"],
+      "voice": "female"
+    },
+    {
+      "id": "u39_19",
+      "category": "stative",
+      "categoryLabel": "状态动词与进行时对比",
+      "en": "I can see him over there, and I'm seeing him tonight for dinner.",
+      "zh": "我能看见他在那边，而且我今晚要和他一起吃晚饭。",
+      "cue": "区分看见（can see）和约好见面（am seeing）",
+      "keywords": ["seeing", "tonight"],
+      "voice": "female"
+    },
+    {
+      "id": "u39_20",
+      "category": "stative",
+      "categoryLabel": "状态动词与进行时对比",
+      "en": "I think it's a good idea, and I'm thinking of moving to London.",
+      "zh": "我觉得这是个好主意，我正考虑搬去伦敦呢。",
+      "cue": "区分“认为（I think）”和“正在考虑（I'm thinking of）”",
+      "keywords": ["think", "thinking of"],
+      "voice": "female"
+    },
+    {
+      "id": "u39_21",
+      "category": "stative",
+      "categoryLabel": "状态动词与进行时对比",
+      "en": "You look great today! By the way, I'm looking for a new job.",
+      "zh": "你今天气色真好！顺便说一句，我最近在找新工作。",
+      "cue": "夸人看起来气色好，再说自己正在找新工作",
+      "keywords": ["look great", "looking for"],
+      "voice": "female"
+    },
+    {
+      "id": "u39_22",
+      "category": "stative",
+      "categoryLabel": "状态动词与进行时对比",
+      "en": "No, you're fine. There's no need to panic.",
+      "zh": "别担心，你做得很好。没必要慌张。",
+      "cue": "安抚紧张的朋友/同事：没必要慌张",
+      "keywords": ["fine", "panic"],
+      "voice": "male"
+    },
+    {
+      "id": "u39_23",
+      "category": "stative",
+      "categoryLabel": "状态动词与进行时对比",
+      "en": "Don't worry. You should hear what they are saying. It's all very positive.",
+      "zh": "别担心。你真该听听他们怎么夸的，全都是好评。",
+      "cue": "安慰对方说大家的评价都非常正面",
+      "keywords": ["hear", "positive"],
+      "voice": "male"
+    },
+    {
+      "id": "u39_24",
+      "category": "stative",
+      "categoryLabel": "状态动词与进行时对比",
+      "en": "The total market for appliances has grown every year since 2013.",
+      "zh": "自 2013 年以来，家电整体市场每年都在增长。",
+      "cue": "用图表汇报语句描述整体市场持续增长",
+      "keywords": ["total market", "grown"],
+      "voice": "female"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "u39_d1",
+      "title": "对话 1 · 认识公司架构（Todd & Aanya）",
+      "scene": "Todd 把 Aanya 叫进办公室考她公司类型和组织架构图。",
+      "lines": [
+        { "id": "u39_d1_01", "speaker": "Todd", "voice": "male", "en": "Aanya, do you have a minute? Please come into my office.", "zh": "阿妮娅，你有空吗？请进我办公室一下。", "rolePrompt": "叫对方进办公室聊一分钟" },
+        { "id": "u39_d1_02", "speaker": "Aanya", "voice": "female", "en": "Um, sure.", "zh": "嗯，好的。", "rolePrompt": "礼貌回应好的" },
+        { "id": "u39_d1_03", "speaker": "Todd", "voice": "male", "en": "Tell me, Aanya. What kind of corporation is this?", "zh": "告诉我，阿妮娅，我们这是一家什么类型的企业？", "rolePrompt": "问我们是什么类型的企业" },
+        { "id": "u39_d1_04", "speaker": "Aanya", "voice": "female", "en": "Sorry, what do you mean?", "zh": "抱歉，你是什么意思？", "rolePrompt": "没听明白，礼貌反问什么意思" },
+        { "id": "u39_d1_05", "speaker": "Todd", "voice": "male", "en": "Come on, Aanya. It's a simple question.", "zh": "拜托，阿妮娅，这是个很简单的问题。", "rolePrompt": "催促说这是个简单问题" },
+        { "id": "u39_d1_06", "speaker": "Aanya", "voice": "female", "en": "We make things, so we're a manufacturer. We have many factories, so we're factory-based.", "zh": "我们生产东西，所以是制造商；有很多工厂，所以是以工厂为基础的企业。", "rolePrompt": "回答我们是制造商且以工厂为基础" },
+        { "id": "u39_d1_07", "speaker": "Todd", "voice": "male", "en": "Please take a look at this chart. What is it?", "zh": "请看下这张图表。这是什么？", "rolePrompt": "请对方看图表并提问" },
+        { "id": "u39_d1_08", "speaker": "Aanya", "voice": "female", "en": "It's an organizational chart. There's the CEO at the top, then the vice presidents.", "zh": "这是一张组织架构图。最上面是首席执行官，下面是副总裁们。", "rolePrompt": "说明这是组织架构图，顶层是 CEO，下面是副总裁" }
+      ]
+    },
+    {
+      "id": "u39_d2",
+      "title": "对话 2 · 销售汇报交锋（Marco & Todd）",
+      "scene": "Marco 汇报今年销售额下滑，与老板 Todd 在原因和方案上产生分歧。",
+      "lines": [
+        { "id": "u39_d2_01", "speaker": "Marco", "voice": "male", "en": "Thanks, everyone, for coming in early. I want to give a quick presentation on our sales.", "zh": "谢谢大家一早过来。我想快速汇报一下我们的销售情况。", "rolePrompt": "开场感谢大家早到，说要做个简短销售汇报" },
+        { "id": "u39_d2_02", "speaker": "Todd", "voice": "female", "en": "I hope it's good news.", "zh": "我希望是好消息。", "rolePrompt": "回应说希望是好消息" },
+        { "id": "u39_d2_03", "speaker": "Marco", "voice": "male", "en": "No, not really. It's not looking good. Our sales have gone down this year, and we are behind our competitors.", "zh": "不太算。情况不太乐观。今年我们的销售额下降了，而且落后于竞争对手。", "rolePrompt": "坦诚情况不妙，今年销售下滑且落后于对手" },
+        { "id": "u39_d2_04", "speaker": "Todd", "voice": "female", "en": "Why do you think this is?", "zh": "你觉得是什么原因？", "rolePrompt": "追问下滑原因" },
+        { "id": "u39_d2_05", "speaker": "Marco", "voice": "male", "en": "Well, in my opinion there have been some changes in management. I believe other brands now seem cooler than ours.", "zh": "嗯，在我看来是管理层发生了一些变化。我觉得其他品牌现在显得比我们更酷。", "rolePrompt": "用 in my opinion 指出管理变动且别的品牌显得更酷" },
+        { "id": "u39_d2_06", "speaker": "Todd", "voice": "female", "en": "I completely disagree. I'm thinking that the reason our sales are down is because you guys are not working hard enough.", "zh": "我完全不同意。我觉得销售下滑是因为你们工作不够努力。", "rolePrompt": "强烈反对，指责团队不够努力" },
+        { "id": "u39_d2_07", "speaker": "Marco", "voice": "male", "en": "I don't agree. Every member of the team is working very hard.", "zh": "我不同意。团队里的每个人都工作得非常努力。", "rolePrompt": "礼貌而坚定地反驳，强调每个成员都很努力" },
+        { "id": "u39_d2_08", "speaker": "Todd", "voice": "female", "en": "I'm seeing the Big Boss this afternoon, and I believe he will ask us to save more money.", "zh": "我今天下午要见大老板，我想他会要求我们省更多钱。", "rolePrompt": "说下午要见大老板，预计要削减开支" },
+        { "id": "u39_d2_09", "speaker": "Marco", "voice": "male", "en": "I think that's a bad idea. Saving money will make our sales problem worse.", "zh": "我觉得那是个坏主意。省钱只会让我们的销售问题变得更糟。", "rolePrompt": "表态这是坏主意，省钱会让销售更糟" }
+      ]
+    },
+    {
+      "id": "u39_d3",
+      "title": "对话 3 · 厨房试菜与状态动词（Sofi & Diego）",
+      "scene": "Sofi 在厨房里手忙脚乱，Diego 帮她试菜并安抚情绪，自然练习 look/taste/hear/feel 的一般时与进行时。",
+      "lines": [
+        { "id": "u39_d3_01", "speaker": "Sofi", "voice": "female", "en": "Diego, come here! I'm panicking.", "zh": "迭戈，快过来！我慌死了。", "rolePrompt": "焦急喊人过来，说自己慌了" },
+        { "id": "u39_d3_02", "speaker": "Diego", "voice": "male", "en": "No, you're fine. No need to panic.", "zh": "没事，你很好，没必要慌。", "rolePrompt": "安抚对方没必要慌张" },
+        { "id": "u39_d3_03", "speaker": "Sofi", "voice": "female", "en": "I'm looking for the flour. Where is it?", "zh": "我在找面粉，它在哪儿？", "rolePrompt": "问面粉在哪，说正在找" },
+        { "id": "u39_d3_04", "speaker": "Diego", "voice": "male", "en": "Look, Sofi. It's right here. And I'm tasting your stew. It tastes wonderful!", "zh": "看，索菲，就在这儿。而且我正在尝你的炖菜，味道棒极了！", "rolePrompt": "指出面粉就在这，并夸炖菜尝起来很棒" },
+        { "id": "u39_d3_05", "speaker": "Sofi", "voice": "female", "en": "Oh, I'm so glad. But I'm not hearing any happy noises from the dining room.", "zh": "哦，我太高兴了。可是我没听见餐厅里有什么开心的声音呀。", "rolePrompt": "说很高兴，但担心餐厅里太安静没听到好评" },
+        { "id": "u39_d3_06", "speaker": "Diego", "voice": "male", "en": "Don't worry. You should hear what they are saying. It's all very positive.", "zh": "别担心。你真该听听他们都在说什么，全是好评。", "rolePrompt": "安慰说客人们的评价都很正面" },
+        { "id": "u39_d3_07", "speaker": "Sofi", "voice": "female", "en": "OK. I'm feeling better now.", "zh": "好吧，我现在感觉好多了。", "rolePrompt": "松一口气说感觉好多了" },
+        { "id": "u39_d3_08", "speaker": "Diego", "voice": "male", "en": "Well, you should feel really proud of yourself.", "zh": "嗯，你真该为自己感到骄傲。", "rolePrompt": "鼓励对方应该为自己感到自豪" }
+      ]
+    }
+  ]
+}

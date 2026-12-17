@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Wall Street Practice · British English Learning Studio</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- TOP WSE-STYLE NAVIGATION BAR -->
+  <header class="wse-topbar" id="mainTopbar">
+    <div class="wse-topbar-inner">
+      <div class="wse-brand" id="homeLogoBtn" role="button" tabindex="0">
+        <span class="wse-logo-mark">WS</span>
+        <div class="wse-brand-text">
+          <span class="wse-brand-title">English Practice Studio</span>
+          <span class="wse-brand-sub">British English · Interactive Drills</span>
+        </div>
+      </div>
+
+      <nav class="wse-nav" id="mainNav">
+        <button class="wse-nav-btn active" data-view="foundation">Foundation (1–8)</button>
+        <button class="wse-nav-btn" data-view="mistakes">
+          Mistakes <span class="wse-nav-badge hidden" id="navMistakeBadge">0</span>
+        </button>
+        <button class="wse-nav-btn" data-view="commute">Commute MP3</button>
+        <button class="wse-nav-btn" data-view="advanced">Unit 38–39</button>
+      </nav>
+
+      <div class="wse-topbar-right">
+        <div class="wse-timer-pill" title="Today's practice time (Goal: 30 min)">
+          <span class="wse-timer-dot"></span>
+          <span id="dailyTimeText">00:00</span>
+          <span class="wse-timer-goal">/ 30m</span>
+        </div>
+        <button class="wse-ghost-btn" id="backupBtn" title="Backup or restore progress">⚙️</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- VIEW 1: FOUNDATION COURSE MAP (DEFAULT HOME) -->
+  <main class="wse-page" id="view-foundation">
+    <div class="wse-hero-card">
+      <div>
+        <div class="wse-pill-blue">FOUNDATION TRACK · A1 → B1 BRIDGE</div>
+        <h1 class="wse-hero-title">Step-by-Step British English Practice</h1>
+        <p class="wse-hero-desc">
+          Start with short, clear everyday sentences. Pure English by default — tap <strong>中文提示</strong> anytime you need help. Every correct answer plays natural British English audio so you can listen &amp; repeat aloud.
+        </p>
+      </div>
+      <div class="wse-hero-stats">
+        <div class="wse-stat-box">
+          <div class="wse-stat-num" id="heroStagesDone">0 / 8</div>
+          <div class="wse-stat-lbl">Stages Passed</div>
+        </div>
+        <div class="wse-stat-box">
+          <div class="wse-stat-num" id="heroMastered">0 / 80</div>
+          <div class="wse-stat-lbl">Questions Mastered</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Quick Mistake Retry Banner (visible when user has mistakes) -->
+    <div class="wse-mistake-banner hidden" id="homeMistakeBanner">
+      <div>
+        <strong>🔁 You have <span id="homeMistakeCount">0</span> missed questions ready to review</strong>
+        <p class="muted-sm">Practising your mistakes again is the fastest way to build lasting confidence.</p>
+      </div>
+      <button class="wse-btn-danger" id="startMistakeBannerBtn">Practice Mistakes Now →</button>
+    </div>
+
+    <div class="wse-stage-grid" id="stageGrid"></div>
+  </main>
+
+  <!-- VIEW 2: WSE EXERCISE RUNNER (FULL-FOCUS WALL STREET ENGLISH STYLE) -->
+  <section class="wse-runner hidden" id="view-runner">
+    <header class="runner-header">
+      <button class="runner-back-btn" id="runnerBackBtn" aria-label="Back to stages">
+        <span class="chevron">‹</span> Back
+      </button>
+      <div class="runner-title-wrap">
+        <span class="runner-title" id="runnerTitle">Stage 1 | Lesson 1</span>
+      </div>
+      <div class="runner-progress-wrap">
+        <div class="runner-dots" id="runnerDots"></div>
+        <span class="runner-fraction" id="runnerFraction">1 / 10</span>
+      </div>
+    </header>
+
+    <div class="runner-stage-body">
+      <div class="runner-activity-bar">
+        <div class="runner-activity-left">
+          <span class="activity-code" id="activityCode">Activity 1.1</span>
+          <span class="activity-inst" id="activityInstruction">Choose the correct option.</span>
+        </div>
+        <button class="hint-toggle-btn" id="toggleZhHintBtn">💡 中文提示</button>
+      </div>
+
+      <div class="runner-retry-banner hidden" id="retryRoundBanner">
+        🔁 <strong>Retry Round:</strong> Let's practise the questions you missed earlier so they really stick!
+      </div>
+
+      <div class="runner-card" id="runnerCard">
+        <!-- Optional Language Boost Badge -->
+        <div class="boost-badge hidden" id="boostBadge">⚡ Language boost</div>
+
+        <!-- Optional Chinese Hint Box (Hidden by Default!) -->
+        <div class="zh-hint-box hidden" id="zhHintBox"></div>
+
+        <!-- Dynamic Question Content -->
+        <div id="questionContent"></div>
+
+        <!-- WSE Feedback Card -->
+        <div class="wse-feedback-card hidden" id="feedbackCard">
+          <div class="wse-feedback-head">
+            <span>💡 <strong>Feedback:</strong></span>
+            <button class="wse-feedback-close" id="closeFeedbackBtn" aria-label="Close feedback">✕</button>
+          </div>
+          <div class="wse-feedback-body" id="feedbackBody"></div>
+        </div>
+
+        <!-- Post-Answer Audio & Continue Bar -->
+        <div class="runner-footer-bar">
+          <div class="runner-audio-mini hidden" id="postAudioBar">
+            <button class="wse-audio-play-sm" id="postReplayBtn">🔊 Replay UK</button>
+            <button class="wse-audio-play-sm" id="postSlowBtn">🐢 0.8x Slow</button>
+            <span class="shadow-nudge">Repeat aloud once!</span>
+          </div>
+          <div class="runner-action-right">
+            <button class="wse-btn-primary hidden" id="checkBtn">Check</button>
+            <button class="wse-btn-success hidden" id="continueBtn">Continue →</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stage Complete Celebration Card -->
+      <div class="runner-card complete-card hidden" id="stageCompleteCard">
+        <div class="complete-icon">🎉</div>
+        <h2 id="completeTitle">Stage Complete!</h2>
+        <p id="completeStats" class="muted"></p>
+        <div class="complete-actions">
+          <button class="wse-btn-outline" id="replayStageBtn">🔄 Practice Again</button>
+          <button class="wse-btn-primary" id="nextStageBtn">Next Stage →</button>
+          <button class="wse-btn-ghost" id="backToMapBtn">Course Map</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIEW 3: PERSISTENT MISTAKE BANK -->
+  <main class="wse-page hidden" id="view-mistakes">
+    <div class="wse-section-head">
+      <div>
+        <h2>🔁 Mistake Review Bank (错题反复刷)</h2>
+        <p class="muted">Every question you miss is automatically saved here. Answer it correctly <strong>twice in a row</strong> in Mistake Drill to clear it.</p>
+      </div>
+      <button class="wse-btn-primary" id="startAllMistakesBtn">Start Mistake Drill →</button>
+    </div>
+    <div class="mistake-list" id="mistakeList"></div>
+  </main>
+
+  <!-- VIEW 4: COMMUTE MP3 PACKS -->
+  <main class="wse-page hidden" id="view-commute">
+    <div class="wse-section-head">
+      <div>
+        <h2>🚌 Commute Audio Packs (坐车磨耳朵 MP3)</h2>
+        <p class="muted">Listen directly in your phone browser or download MP3s for offline commute practice.</p>
+      </div>
+    </div>
+    <div class="mp3-section-label">🟢 Foundation Track (Stages 1–8)</div>
+    <div class="mp3-grid" id="foundationMp3Grid"></div>
+
+    <div class="mp3-section-label" style="margin-top:24px;">🟡 Intermediate Track (Unit 38 &amp; Unit 39)</div>
+    <div class="mp3-grid" id="unitMp3Grid"></div>
+  </main>
+
+  <!-- VIEW 5: ADVANCED UNIT 38-39 LISTENING & SPEAKING TRAINER -->
+  <main class="wse-page hidden" id="view-advanced">
+    <div class="wse-section-head">
+      <div>
+        <h2>🎧 Unit 38–39 Listening &amp; Speaking Lab</h2>
+        <p class="muted">Once you feel comfortable with Foundation Stages 1–8, switch here for blind listening, shadowing, and 4-second fast recall.</p>
+      </div>
+      <select id="advUnitSelect" class="wse-select"></select>
+    </div>
+
+    <div class="adv-mode-tabs">
+      <button class="adv-tab active" data-adv="listen">🎧 Blind Listening</button>
+      <button class="adv-tab" data-adv="shadow">🗣️ Shadow &amp; Record</button>
+      <button class="adv-tab" data-adv="recall">⚡ 4s Fast Recall</button>
+      <button class="adv-tab" data-adv="dialogue">💬 UK Dialogue</button>
+    </div>
+
+    <div class="runner-card" id="advContainer"></div>
+  </main>
+
+  <!-- BACKUP / RESTORE MODAL -->
+  <div class="modal-backdrop hidden" id="backupModal">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3>⚙️ Settings &amp; Progress Backup</h3>
+        <button class="modal-close" id="closeBackupModal">✕</button>
+      </div>
+      <div class="modal-body">
+        <p class="muted-sm">Your progress, stage completions, and mistake bank are saved automatically in your browser. Export a backup anytime if you switch devices.</p>
+        <div class="backup-row">
+          <button class="wse-btn-outline" id="exportBtn">⬇️ Export Progress JSON</button>
+          <label class="wse-btn-outline" style="cursor:pointer;">
+            ⬆️ Import Progress JSON
+            <input type="file" id="importInput" accept=".json" hidden />
+          </label>
+        </div>
+        <hr class="modal-hr" />
+        <div class="backup-row">
+          <button class="wse-btn-ghost" id="resetProgressBtn">🗑️ Reset All Progress</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <audio id="globalAudio" preload="auto"></audio>
+  <script src="./app.js"></script>
+</body>
+</html>

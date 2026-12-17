@@ -1,0 +1,1243 @@
+{
+  "courseTitle": "Foundation Track · 基础闯关 8 关",
+  "subtitle": "从零稳固基础语感、听力辨音与开口造句（完成后无缝衔接 Unit 37–50）",
+  "accent": "en-GB",
+  "stages": [
+    {
+      "id": "s1",
+      "number": 1,
+      "title": "Stage 1 · Be Verbs & Greetings",
+      "zhTitle": "Be 动词与日常自我介绍",
+      "levelTag": "A1 · 入门第 1 关",
+      "summary": "用最简单的 4–7 词短句掌握 am / is / are、基本问候与自我介绍，轻松起步。",
+      "questions": [
+        {
+          "id": "s1_q1",
+          "activity": "1.1",
+          "type": "choose",
+          "instruction": "Choose the correct word to complete the sentence.",
+          "prompt": "Hello! I ___ from Hong Kong.",
+          "options": ["am", "is", "are"],
+          "answer": "am",
+          "audioText": "Hello! I am from Hong Kong.",
+          "voice": "female",
+          "zhHint": "你好！我来自香港。",
+          "feedback": "主语是 I 时，Be 动词固定用 am（口语常缩读为 I'm）。"
+        },
+        {
+          "id": "s1_q2",
+          "activity": "1.2",
+          "type": "choose",
+          "instruction": "Choose the correct word to complete the conversation.",
+          "dialogue": [
+            { "speaker": "Emma", "text": "Hi, ___ you a new student here?" },
+            { "speaker": "Tom", "text": "Yes, I am. Nice to meet you!" }
+          ],
+          "options": ["Am", "Is", "Are"],
+          "answer": "Are",
+          "audioText": "Hi, are you a new student here? Yes, I am. Nice to meet you!",
+          "voice": "female",
+          "zhHint": "嗨，你是这里的新学生吗？是的，很高兴认识你！",
+          "feedback": "主语是 you 时，Be 动词要用 are；提问时把 Are 放到 you 前面。"
+        },
+        {
+          "id": "s1_q3",
+          "activity": "1.3",
+          "type": "listen_choose",
+          "instruction": "Listen to the British English audio and choose the best reply.",
+          "prompt": "Choose the most natural reply:",
+          "audioText": "Good morning! How are you doing today?",
+          "voice": "male",
+          "options": [
+            "I'm very well, thank you. And you?",
+            "I am twenty-eight years old.",
+            "Yes, it is on the left."
+          ],
+          "answer": "I'm very well, thank you. And you?",
+          "zhHint": "音频：早上好！你今天过得怎么样？",
+          "feedback": "听到 How are you (doing)? 是在问候近况，最地道的英式回答是 I'm very well, thank you. And you?"
+        },
+        {
+          "id": "s1_q4",
+          "activity": "1.4",
+          "type": "choose",
+          "instruction": "Choose the correct option.",
+          "prompt": "My brother ___ an engineer. He works in a big company.",
+          "options": ["am", "is", "are"],
+          "answer": "is",
+          "audioText": "My brother is an engineer. He works in a big company.",
+          "voice": "male",
+          "zhHint": "我哥哥是一名工程师，他在一家大公司工作。",
+          "feedback": "My brother 是第三人称单数（等于 he），所以 Be 动词要用 is。"
+        },
+        {
+          "id": "s1_q5",
+          "activity": "1.5",
+          "type": "order",
+          "boost": true,
+          "instruction": "Put the words in the right order.",
+          "words": ["This", "is", "my", "friend", "Sarah", "."],
+          "audioText": "This is my friend Sarah.",
+          "voice": "female",
+          "zhHint": "这是我的朋友萨拉。",
+          "feedback": "向别人介绍朋友时，直接用固定句型 This is my friend + 名字。"
+        },
+        {
+          "id": "s1_q6",
+          "activity": "1.6",
+          "type": "pool",
+          "instruction": "Put the words into the right space.",
+          "pool": ["am", "is", "are"],
+          "sentences": [
+            { "before": "We ", "after": " very happy to be here.", "answer": "are" },
+            { "before": "The coffee ", "after": " really hot.", "answer": "is" },
+            { "before": "I ", "after": " ready to start now.", "answer": "am" }
+          ],
+          "audioText": "We are very happy to be here. The coffee is really hot. I am ready to start now.",
+          "voice": "female",
+          "zhHint": "1. 我们很高兴来到这里。2. 这杯咖啡很烫。3. 我现在准备好开始了。",
+          "feedback": "记住口诀：I 用 am，you / we / they 用 are，单个事物或 he / she / it 用 is。"
+        },
+        {
+          "id": "s1_q7",
+          "activity": "1.7",
+          "type": "choose",
+          "instruction": "Choose the correct negative sentence.",
+          "prompt": "No, thanks. I ___ hungry right now.",
+          "options": ["not am", "am not", "isn't"],
+          "answer": "am not",
+          "audioText": "No, thanks. I am not hungry right now.",
+          "voice": "male",
+          "zhHint": "不用了谢谢，我现在不饿。",
+          "feedback": "Be 动词变否定直接把 not 放在 Be 动词后面：I am not（口语常说 I'm not）。"
+        },
+        {
+          "id": "s1_q8",
+          "activity": "1.8",
+          "type": "listen_choose",
+          "instruction": "Listen carefully and choose the exact sentence you hear.",
+          "prompt": "What did the speaker say?",
+          "audioText": "Are they from London or Manchester?",
+          "voice": "female",
+          "options": [
+            "Are they from London or Manchester?",
+            "They are in London on Monday.",
+            "Is he from London or Manchester?"
+          ],
+          "answer": "Are they from London or Manchester?",
+          "zhHint": "音频：他们来自伦敦还是曼彻斯特？",
+          "feedback": "注意听开头的 Are they（复数提问）和中间的 or（还是）。"
+        },
+        {
+          "id": "s1_q9",
+          "activity": "1.9",
+          "type": "order",
+          "boost": true,
+          "instruction": "Put the words in the right order.",
+          "words": ["Where", "are", "you", "from", "?"],
+          "audioText": "Where are you from?",
+          "voice": "male",
+          "zhHint": "你来自哪里？",
+          "feedback": "问对方来自哪里，固定语序是 Where + are + you + from?"
+        },
+        {
+          "id": "s1_q10",
+          "activity": "1.10",
+          "type": "match",
+          "instruction": "Match each question to the right answer.",
+          "pairs": [
+            { "id": "s1_q10_p1", "left": "What's your name?", "right": "My name is Alex." },
+            { "id": "s1_q10_p2", "left": "Are you busy today?", "right": "No, I'm free this afternoon." },
+            { "id": "s1_q10_p3", "left": "Is this your bag?", "right": "Yes, thank you very much." }
+          ],
+          "audioText": "What's your name? My name is Alex. Are you busy today? No, I'm free this afternoon. Is this your bag? Yes, thank you very much.",
+          "voice": "female",
+          "zhHint": "1. 你叫什么名字？ 2. 你今天忙吗？ 3. 这是你的包吗？",
+          "feedback": "注意问答呼应：Are you...? 用 I'm... 回答；Is this...? 用 Yes/No 回答。"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "number": 2,
+      "title": "Stage 2 · Daily Habits & Simple Present",
+      "zhTitle": "日常习惯与一般现在时（do / does / -s）",
+      "levelTag": "A1 · 入门第 2 关",
+      "summary": "攻克中国学习者最容易丢分的第三人称单数 -s 以及 do / does 提问，告别低级语法失误。",
+      "questions": [
+        {
+          "id": "s2_q1",
+          "activity": "2.1",
+          "type": "choose",
+          "instruction": "Choose the correct verb form.",
+          "prompt": "I ___ coffee every morning before work.",
+          "options": ["drink", "drinks", "drinking"],
+          "answer": "drink",
+          "audioText": "I drink coffee every morning before work.",
+          "voice": "male",
+          "zhHint": "我每天上班前都会喝咖啡。",
+          "feedback": "说每天的习惯用一般现在时，主语是 I 时动词保持原形 drink。"
+        },
+        {
+          "id": "s2_q2",
+          "activity": "2.2",
+          "type": "choose",
+          "instruction": "Choose the correct verb form.",
+          "prompt": "He ___ that this plan is a good idea.",
+          "options": ["believe", "believes", "is believe"],
+          "answer": "believes",
+          "audioText": "He believes that this plan is a good idea.",
+          "voice": "female",
+          "zhHint": "他认为这个计划是个好主意。",
+          "feedback": "主语是第三人称单数 He，一般现在时动词结尾必须加 -s：He believes /bɪˈliːvz/。"
+        },
+        {
+          "id": "s2_q3",
+          "activity": "2.3",
+          "type": "choose",
+          "instruction": "Choose the correct question.",
+          "dialogue": [
+            { "speaker": "Sofi", "text": "What time ___ the train leave?" },
+            { "speaker": "Diego", "text": "It leaves at two twenty." }
+          ],
+          "options": ["is", "do", "does"],
+          "answer": "does",
+          "audioText": "What time does the train leave? It leaves at two twenty.",
+          "voice": "female",
+          "zhHint": "火车几点发车？两点二十发车。",
+          "feedback": "句子里已经有实义动词 leave，提问不能用 is！the train 是单数，要用 does + 动词原形 leave。"
+        },
+        {
+          "id": "s2_q4",
+          "activity": "2.4",
+          "type": "listen_choose",
+          "instruction": "Listen to the audio and choose the correct meaning.",
+          "prompt": "What does he do on Sundays?",
+          "audioText": "On Sundays, he usually cooks dinner for his family.",
+          "voice": "male",
+          "options": [
+            "He usually makes dinner for his family.",
+            "He always eats at a restaurant.",
+            "He goes to the office on Sundays."
+          ],
+          "answer": "He usually makes dinner for his family.",
+          "zhHint": "音频：周日他通常会给家人做晚饭。",
+          "feedback": "抓住听到的关键词：Sundays（周日）、usually（通常）、cooks dinner（做晚饭）。"
+        },
+        {
+          "id": "s2_q5",
+          "activity": "2.5",
+          "type": "order",
+          "boost": true,
+          "instruction": "Put the words in the right order.",
+          "words": ["She", "doesn't", "like", "spicy", "food", "."],
+          "audioText": "She doesn't like spicy food.",
+          "voice": "female",
+          "zhHint": "她不喜欢吃辣的食物。",
+          "feedback": "第三人称单数否定用 doesn't + 动词原形（注意用了 doesn't 后，like 不再加 s）。"
+        },
+        {
+          "id": "s2_q6",
+          "activity": "2.6",
+          "type": "pool",
+          "instruction": "Put the words into the right space.",
+          "pool": ["works", "work", "doesn't"],
+          "sentences": [
+            { "before": "My sister ", "after": " in a bank.", "answer": "works" },
+            { "before": "They ", "after": " from Monday to Friday.", "answer": "work" },
+            { "before": "Tom ", "after": " drive to the office.", "answer": "doesn't" }
+          ],
+          "audioText": "My sister works in a bank. They work from Monday to Friday. Tom doesn't drive to the office.",
+          "voice": "male",
+          "zhHint": "1. 我妹妹在银行工作。2. 他们周一到周五上班。3. 汤姆不开车去办公室。",
+          "feedback": "单数主语（My sister）动词加 s；复数主语（They）用原形；单数否定用 doesn't。"
+        },
+        {
+          "id": "s2_q7",
+          "activity": "2.7",
+          "type": "choose",
+          "instruction": "Choose the correct option.",
+          "prompt": "I don't ___ the restaurant, I just work in the kitchen.",
+          "options": ["run", "runs", "running"],
+          "answer": "run",
+          "audioText": "I don't run the restaurant, I just work in the kitchen.",
+          "voice": "male",
+          "zhHint": "这家餐厅不是我经营的，我只是在厨房工作。",
+          "feedback": "don't 后面永远接动词原形；run a restaurant 是高频地道表达“经营一家餐厅”。"
+        },
+        {
+          "id": "s2_q8",
+          "activity": "2.8",
+          "type": "listen_choose",
+          "instruction": "Listen and choose the best reply.",
+          "prompt": "Choose the right answer:",
+          "audioText": "Do you take the underground to work every day?",
+          "voice": "female",
+          "options": [
+            "Yes, I do. It takes about twenty minutes.",
+            "Yes, I am twenty minutes.",
+            "No, it didn't rain yesterday."
+          ],
+          "answer": "Yes, I do. It takes about twenty minutes.",
+          "zhHint": "音频：你每天坐地铁上班吗？（英式英语中地铁常说 the underground 或 the tube）",
+          "feedback": "用 Do you...? 提问，简短回答用 Yes, I do. / No, I don't.。"
+        },
+        {
+          "id": "s2_q9",
+          "activity": "2.9",
+          "type": "order",
+          "boost": true,
+          "instruction": "Put the words in the right order.",
+          "words": ["What", "time", "does", "the", "shop", "open", "?"],
+          "audioText": "What time does the shop open?",
+          "voice": "female",
+          "zhHint": "这家店几点开门？",
+          "feedback": "问营业/发车时间的万能模板：What time does + 单数事物 + 动词原形？"
+        },
+        {
+          "id": "s2_q10",
+          "activity": "2.10",
+          "type": "match",
+          "instruction": "Match each question to the right answer.",
+          "pairs": [
+            { "id": "s2_q10_p1", "left": "Where do you live?", "right": "I live near the train station." },
+            { "id": "s2_q10_p2", "left": "Does she speak English?", "right": "Yes, she speaks it very well." },
+            { "id": "s2_q10_p3", "left": "How often do you exercise?", "right": "About three times a week." }
+          ],
+          "audioText": "Where do you live? I live near the train station. Does she speak English? Yes, she speaks it very well. How often do you exercise? About three times a week.",
+          "voice": "male",
+          "zhHint": "1. 你住在哪儿？ 2. 她会说英语吗？ 3. 你多久锻炼一次？",
+          "feedback": "记住三个高频疑问词：Where（哪里）、Does she（她是否）、How often（多久一次）。"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "number": 3,
+      "title": "Stage 3 · Right Now: Present Continuous",
+      "zhTitle": "正在发生的事：现在进行时",
+      "levelTag": "A1+ · 基础第 3 关",
+      "summary": "分清“平时习惯（一般现在时）”和“此刻/现阶段正在做（be + -ing）”，日常聊天最常用。",
+      "questions": [
+        {
+          "id": "s3_q1",
+          "activity": "3.1",
+          "type": "choose",
+          "instruction": "Choose the correct option.",
+          "prompt": "Sorry, I can't talk now. I ___ dinner.",
+          "options": ["cook", "am cooking", "cooked"],
+          "answer": "am cooking",
+          "audioText": "Sorry, I can't talk now. I am cooking dinner.",
+          "voice": "female",
+          "zhHint": "抱歉，我现在不方便聊，我正在做晚饭。",
+          "feedback": "句子里有 now（此刻），表示正在进行的动作，要用 am / is / are + 动词-ing。"
+        },
+        {
+          "id": "s3_q2",
+          "activity": "3.2",
+          "type": "choose",
+          "instruction": "Choose the correct phrase for the conversation.",
+          "dialogue": [
+            { "speaker": "Khae", "text": "Why ___ this?" },
+            { "speaker": "Marco", "text": "Because the company needs to save money." }
+          ],
+          "options": ["do you do", "are we doing", "we doing"],
+          "answer": "are we doing",
+          "audioText": "Why are we doing this? Because the company needs to save money.",
+          "voice": "female",
+          "zhHint": "我们为什么要做这件事？因为公司需要省钱。",
+          "feedback": "针对眼下正在做的决定发问，用现在进行时疑问语序：Why + are + we + doing...?"
+        },
+        {
+          "id": "s3_q3",
+          "activity": "3.3",
+          "type": "listen_choose",
+          "instruction": "Listen and choose what the person is doing right now.",
+          "prompt": "What is Sarah doing at the moment?",
+          "audioText": "Sarah is waiting for the bus outside the office.",
+          "voice": "male",
+          "options": [
+            "She is waiting for the bus.",
+            "She is driving home now.",
+            "She is having a meeting."
+          ],
+          "answer": "She is waiting for the bus.",
+          "zhHint": "音频：萨拉正在办公室外面等公交车。",
+          "feedback": "听到 is waiting for the bus，记住 wait for（等待）这个常用搭配。"
+        },
+        {
+          "id": "s3_q4",
+          "activity": "3.4",
+          "type": "order",
+          "boost": true,
+          "instruction": "Put the words in the right order.",
+          "words": ["What", "are", "you", "looking", "for", "?"],
+          "audioText": "What are you looking for?",
+          "voice": "female",
+          "zhHint": "你在找什么呢？",
+          "feedback": "look for 是“寻找”，提问时把介词 for 留在句尾：What are you looking for?"
+        },
+        {
+          "id": "s3_q5",
+          "activity": "3.5",
+          "type": "choose",
+          "instruction": "Choose the correct tense.",
+          "prompt": "She ___ to be a doctor and has two years left.",
+          "options": ["studies", "is studying", "has studied"],
+          "answer": "is studying",
+          "audioText": "She is studying to be a doctor and has two years left.",
+          "voice": "female",
+          "zhHint": "她现阶段正在读医科，还有两年毕业。",
+          "feedback": "不仅“这一秒”，现阶段正在进行且尚未结束的长期项目（如学医、学英语）也用现在进行时 is studying。"
+        },
+        {
+          "id": "s3_q6",
+          "activity": "3.6",
+          "type": "pool",
+          "instruction": "Put the words into the right space.",
+          "pool": ["is raining", "am looking", "are talking"],
+          "sentences": [
+            { "before": "Take an umbrella! It ", "after": " outside.", "answer": "is raining" },
+            { "before": "I ", "after": " for a new flat near my office.", "answer": "am looking" },
+            { "before": "What ", "after": " you about?", "answer": "are talking" }
+          ],
+          "audioText": "Take an umbrella! It is raining outside. I am looking for a new flat near my office. What are you talking about?",
+          "voice": "male",
+          "zhHint": "1. 带把伞，外面在下雨。2. 我在办公室附近找新公寓（英音公寓用 flat）。3. 你们在聊什么？",
+          "feedback": "注意：现在进行时一定要同时具备 Be 动词（am/is/are）和动词 -ing，缺一不可！"
+        },
+        {
+          "id": "s3_q7",
+          "activity": "3.7",
+          "type": "choose",
+          "instruction": "Choose the correct option.",
+          "prompt": "Please be quiet! The baby ___.",
+          "options": ["sleeps", "is sleeping", "slept"],
+          "answer": "is sleeping",
+          "audioText": "Please be quiet! The baby is sleeping.",
+          "voice": "female",
+          "zhHint": "请小声点！宝宝正在睡觉。",
+          "feedback": "Please be quiet 提示动作就发生在此时此刻，所以用 is sleeping。"
+        },
+        {
+          "id": "s3_q8",
+          "activity": "3.8",
+          "type": "listen_choose",
+          "instruction": "Listen carefully and choose the best reply.",
+          "prompt": "Choose the most natural reply:",
+          "audioText": "What are you listening to? It sounds really nice!",
+          "voice": "female",
+          "options": [
+            "I'm listening to a British podcast.",
+            "I listen yesterday morning.",
+            "Yes, I am listening you."
+          ],
+          "answer": "I'm listening to a British podcast.",
+          "zhHint": "音频：你在听什么呢？听起来真不错！",
+          "feedback": "记住 listen 后面要加 to：I'm listening to...（不能直接说 listening you）。"
+        },
+        {
+          "id": "s3_q9",
+          "activity": "3.9",
+          "type": "order",
+          "boost": true,
+          "instruction": "Put the words in the right order.",
+          "words": ["I'm", "not", "feeling", "very", "well", "today", "."],
+          "audioText": "I'm not feeling very well today.",
+          "voice": "male",
+          "zhHint": "我今天感觉不太舒服。",
+          "feedback": "表达今天身体不舒服最地道的一句：I'm not feeling very well today."
+        },
+        {
+          "id": "s3_q10",
+          "activity": "3.10",
+          "type": "match",
+          "instruction": "Match each question to the right answer.",
+          "pairs": [
+            { "id": "s3_q10_p1", "left": "Who are you talking to?", "right": "I'm talking to my manager." },
+            { "id": "s3_q10_p2", "left": "Are you working at home today?", "right": "Yes, I'm working from home." },
+            { "id": "s3_q10_p3", "left": "Why is he laughing?", "right": "He's watching a funny video." }
+          ],
+          "audioText": "Who are you talking to? I'm talking to my manager. Are you working at home today? Yes, I'm working from home. Why is he laughing? He's watching a funny video.",
+          "voice": "female",
+          "zhHint": "1. 你在和谁说话？ 2. 你今天在家办公吗？ 3. 他为什么在笑？",
+          "feedback": "用 be + -ing 提问时，回答也保持一致用 be + -ing。"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "number": 4,
+      "title": "Stage 4 · Yesterday & Past Simple",
+      "zhTitle": "聊昨天与过去：一般过去时",
+      "levelTag": "A2 · 基础第 4 关",
+      "summary": "掌握 was / were、did 提问以及口语最高频的 10 个不规则过去式（went / had / saw / bought / took），讲过去不再全用现在时。",
+      "questions": [
+        {
+          "id": "s4_q1",
+          "activity": "4.1",
+          "type": "choose",
+          "instruction": "Choose the correct past verb.",
+          "prompt": "Last weekend, I ___ to the cinema with my friends.",
+          "options": ["go", "went", "going"],
+          "answer": "went",
+          "audioText": "Last weekend, I went to the cinema with my friends.",
+          "voice": "male",
+          "zhHint": "上周末我和朋友去看电影了。",
+          "feedback": "Last weekend（上周末）是过去时间，go 的过去式是不规则变化 went。"
+        },
+        {
+          "id": "s4_q2",
+          "activity": "4.2",
+          "type": "choose",
+          "instruction": "Choose the correct option.",
+          "prompt": "I ___ an action film yesterday and it was really exciting.",
+          "options": ["watch", "watched", "am watching"],
+          "answer": "watched",
+          "audioText": "I watched an action film yesterday and it was really exciting.",
+          "voice": "female",
+          "zhHint": "我昨天看了一部动作片，非常刺激。（注意：an action film，元音音素前用 an）",
+          "feedback": "yesterday 表示昨天，watch 是规则变化直接加 -ed（读 /wɒtʃt/）。同时记住 an action film。"
+        },
+        {
+          "id": "s4_q3",
+          "activity": "4.3",
+          "type": "choose",
+          "instruction": "Choose the correct past Be verb.",
+          "dialogue": [
+            { "speaker": "Nadi", "text": "Sir, how ___ your meal?" },
+            { "speaker": "Customer", "text": "The service was great, thank you." }
+          ],
+          "options": ["is", "was", "were"],
+          "answer": "was",
+          "audioText": "Sir, how was your meal? The service was great, thank you.",
+          "voice": "female",
+          "zhHint": "先生，您这顿饭吃得怎么样？服务非常棒，谢谢。",
+          "feedback": "饭已经吃完了，your meal 是单数，过去时 Be 动词用 was（复数才用 were）。"
+        },
+        {
+          "id": "s4_q4",
+          "activity": "4.4",
+          "type": "listen_choose",
+          "instruction": "Listen to the audio and choose the correct answer.",
+          "prompt": "Why is he tired today?",
+          "audioText": "I stayed up late last night to fix my computer, so I'm sleepy now.",
+          "voice": "male",
+          "options": [
+            "He stayed up late fixing his computer.",
+            "He went to bed very early last night.",
+            "He bought a new computer this morning."
+          ],
+          "answer": "He stayed up late fixing his computer.",
+          "zhHint": "音频：我昨晚熬夜修电脑了，所以我现在很困。",
+          "feedback": "记住高频短语 stay up late（熬夜），过去式是 stayed up late。"
+        },
+        {
+          "id": "s4_q5",
+          "activity": "4.5",
+          "type": "order",
+          "boost": true,
+          "instruction": "Put the words in the right order.",
+          "words": ["Did", "you", "have", "a", "good", "weekend", "?"],
+          "audioText": "Did you have a good weekend?",
+          "voice": "female",
+          "zhHint": "你周末过得愉快吗？",
+          "feedback": "周一上班最常用寒暄句！注意：前面用了 Did，后面的动词必须变回原形 have（不能说 Did you had）。"
+        },
+        {
+          "id": "s4_q6",
+          "activity": "4.6",
+          "type": "pool",
+          "instruction": "Put the past verbs into the right space.",
+          "pool": ["bought", "saw", "had"],
+          "sentences": [
+            { "before": "We ", "after": " lunch together at a nice café.", "answer": "had" },
+            { "before": "I ", "after": " a new jacket on sale yesterday.", "answer": "bought" },
+            { "before": "She ", "after": " an old friend on the train.", "answer": "saw" }
+          ],
+          "audioText": "We had lunch together at a nice café. I bought a new jacket on sale yesterday. She saw an old friend on the train.",
+          "voice": "female",
+          "zhHint": "1. 我们在一家不错的咖啡馆一起吃了午饭。2. 我昨天打折买了件新夹克。3. 她在火车上碰见了一位老朋友。",
+          "feedback": "牢记这三个最高频不规则变化：have → had，buy → bought /bɔːt/，see → saw /sɔː/。"
+        },
+        {
+          "id": "s4_q7",
+          "activity": "4.7",
+          "type": "choose",
+          "instruction": "Choose the correct negative sentence.",
+          "prompt": "I ___ know what to do, because the instructions weren't clear.",
+          "options": ["didn't", "wasn't", "don't"],
+          "answer": "didn't",
+          "audioText": "I didn't know what to do, because the instructions weren't clear.",
+          "voice": "female",
+          "zhHint": "我当时不知道该怎么办，因为说明不够清楚。",
+          "feedback": "过去时的实义动词否定用 didn't + 动词原形（didn't know）。"
+        },
+        {
+          "id": "s4_q8",
+          "activity": "4.8",
+          "type": "listen_choose",
+          "instruction": "Listen and choose the exact sentence you hear.",
+          "prompt": "What happened to the trains?",
+          "audioText": "There weren't enough chairs for everyone to sit down.",
+          "voice": "male",
+          "options": [
+            "There weren't enough chairs for everyone to sit down.",
+            "There were many chairs in the waiting room.",
+            "Everyone sat down on the train."
+          ],
+          "answer": "There weren't enough chairs for everyone to sit down.",
+          "zhHint": "音频：没有足够的椅子让大家坐下。",
+          "feedback": "chairs 是复数，过去式否定用 There weren't；同时记住 enough + 名词 + for + 人。"
+        },
+        {
+          "id": "s4_q9",
+          "activity": "4.9",
+          "type": "order",
+          "boost": true,
+          "instruction": "Put the words in the right order.",
+          "words": ["Where", "did", "you", "buy", "your", "tickets", "?"],
+          "audioText": "Where did you buy your tickets?",
+          "voice": "male",
+          "zhHint": "你在哪里买的票？",
+          "feedback": "过去时特殊疑问句：疑问词 + did + 主语 + 动词原形（buy，不要用 bought）。"
+        },
+        {
+          "id": "s4_q10",
+          "activity": "4.10",
+          "type": "match",
+          "instruction": "Match each past question to the right answer.",
+          "pairs": [
+            { "id": "s4_q10_p1", "left": "Where were you yesterday?", "right": "I was at home all day." },
+            { "id": "s4_q10_p2", "left": "Did you enjoy the meal?", "right": "Yes, it was delicious!" },
+            { "id": "s4_q10_p3", "left": "How did you get here?", "right": "I took the train." }
+          ],
+          "audioText": "Where were you yesterday? I was at home all day. Did you enjoy the meal? Yes, it was delicious! How did you get here? I took the train.",
+          "voice": "female",
+          "zhHint": "1. 你昨天在哪儿？ 2. 你喜欢那顿饭吗？ 3. 你怎么过来的？",
+          "feedback": "take the train（坐火车）的过去式是 took the train，旅游和通勤高频句！"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "number": 5,
+      "title": "Stage 5 · Directions, Travel & Tickets",
+      "zhTitle": "问路、出行与买票（来自你的 Unit 14 & 24）",
+      "levelTag": "A2 · 实战第 5 关",
+      "summary": "用你原资料里的 Unit 14（指路）和 Unit 24（买票出行）练透出国旅行与日常问路高频口语。",
+      "questions": [
+        {
+          "id": "s5_q1",
+          "activity": "5.1",
+          "type": "choose",
+          "instruction": "Choose the correct direction phrase.",
+          "dialogue": [
+            { "speaker": "Boss", "text": "Go out of my office and ___ right. It's at the end of the hall." },
+            { "speaker": "Marco", "text": "Okay, I turn right and walk to the end of the hall." }
+          ],
+          "options": ["turn", "change", "take"],
+          "answer": "turn",
+          "audioText": "Go out of my office and turn right. It's at the end of the hall.",
+          "voice": "male",
+          "zhHint": "走出我办公室往右转，就在走廊尽头。",
+          "feedback": "向右转 / 向左转固定用 turn right / turn left；走廊尽头是 at the end of the hall。"
+        },
+        {
+          "id": "s5_q2",
+          "activity": "5.2",
+          "type": "choose",
+          "instruction": "Choose the right question to ask for the price.",
+          "dialogue": [
+            { "speaker": "Sofi", "text": "___ is a return ticket to Sea Beach?" },
+            { "speaker": "Diego", "text": "A return ticket costs eleven pounds seventy-five." }
+          ],
+          "options": ["How many", "How much", "How long"],
+          "answer": "How much",
+          "audioText": "How much is a return ticket to Sea Beach? A return ticket costs eleven pounds seventy-five.",
+          "voice": "female",
+          "zhHint": "去海滩的往返票多少钱？往返票 11.75 英镑。（英音常用 return ticket 表示往返票）",
+          "feedback": "问价格永远用 How much；问数量才用 How many，问时长用 How long。"
+        },
+        {
+          "id": "s5_q3",
+          "activity": "5.3",
+          "type": "listen_choose",
+          "instruction": "Listen to the directions and choose where the office is.",
+          "prompt": "Where is The Big Boss's office?",
+          "audioText": "Walk to the end of the hall. The office has a red door, and it is on the left.",
+          "voice": "male",
+          "options": [
+            "At the end of the hall, on the left, with a red door.",
+            "Near the entrance, on the right, with a blue door.",
+            "Upstairs next to the lift."
+          ],
+          "answer": "At the end of the hall, on the left, with a red door.",
+          "zhHint": "音频：走到走廊尽头，那间办公室有一扇红门，在左边。",
+          "feedback": "抓住三个位置关键词：end of the hall（走廊尽头）、red door（红门）、on the left（在左边）。"
+        },
+        {
+          "id": "s5_q4",
+          "activity": "5.4",
+          "type": "order",
+          "boost": true,
+          "instruction": "Put the words in the right order.",
+          "words": ["Which", "train", "do", "I", "take", "?"],
+          "audioText": "Which train do I take?",
+          "voice": "female",
+          "zhHint": "我应该坐哪一趟火车？",
+          "feedback": "在火车站/地铁站最实用的问句：Which train / bus / line do I take?"
+        },
+        {
+          "id": "s5_q5",
+          "activity": "5.5",
+          "type": "pool",
+          "instruction": "Put the travel words into the right space.",
+          "pool": ["platform", "change", "takes"],
+          "sentences": [
+            { "before": "It ", "after": " two hours by train to get to London.", "answer": "takes" },
+            { "before": "She waited for ten minutes on the subway ", "after": ".", "answer": "platform" },
+            { "before": "Take the red line and ", "after": " to the yellow line.", "answer": "change" }
+          ],
+          "audioText": "It takes two hours by train to get to London. She waited for ten minutes on the subway platform. Take the red line and change to the yellow line.",
+          "voice": "male",
+          "zhHint": "1. 坐火车去伦敦需要两小时。2. 她在地铁站台等了十分钟。3. 坐红线然后换乘黄线。",
+          "feedback": "三个出行黄金搭配：It takes + 时间（耗时）、platform（站台）、change to（换乘）。"
+        },
+        {
+          "id": "s5_q6",
+          "activity": "5.6",
+          "type": "choose",
+          "instruction": "Choose the correct phrase.",
+          "prompt": "You can buy train tickets at that ___ over there.",
+          "options": ["ticket machine", "coffee shop", "parking lot"],
+          "answer": "ticket machine",
+          "audioText": "You can buy train tickets at that ticket machine over there.",
+          "voice": "female",
+          "zhHint": "你可以在那边那台售票机买火车票。",
+          "feedback": "ticket machine（自动售票机），over there（在那边）。"
+        },
+        {
+          "id": "s5_q7",
+          "activity": "5.7",
+          "type": "order",
+          "boost": true,
+          "instruction": "Put the words in the right order.",
+          "words": ["How", "do", "I", "get", "to", "the", "station", "?"],
+          "audioText": "How do I get to the station?",
+          "voice": "male",
+          "zhHint": "请问去车站怎么走？",
+          "feedback": "万能问路句型：How do I get to + 地点？"
+        },
+        {
+          "id": "s5_q8",
+          "activity": "5.8",
+          "type": "listen_choose",
+          "instruction": "Listen and choose the right ticket type.",
+          "prompt": "What kind of ticket does the speaker want?",
+          "audioText": "I'm flying to New York tomorrow, and I'm coming back in two days. A return ticket, please.",
+          "voice": "female",
+          "options": [
+            "A return / round-trip ticket",
+            "A one-way ticket",
+            "A weekly bus pass"
+          ],
+          "answer": "A return / round-trip ticket",
+          "zhHint": "音频：我明天飞纽约，两天后回来，请给我一张往返票。",
+          "feedback": "单程票是 one-way / single ticket；往返票英音说 return ticket，美音说 round-trip ticket。"
+        },
+        {
+          "id": "s5_q9",
+          "activity": "5.9",
+          "type": "choose",
+          "instruction": "Choose the correct option.",
+          "prompt": "Excuse me, ___ way to the bathroom?",
+          "options": ["Which", "Who", "When"],
+          "answer": "Which",
+          "audioText": "Excuse me, which way to the bathroom?",
+          "voice": "male",
+          "zhHint": "打扰一下，洗手间往哪边走？",
+          "feedback": "Which way to...? 是最简洁自然的“去……往哪边走？”（英式口语洗手间也常说 toilet / loo）。"
+        },
+        {
+          "id": "s5_q10",
+          "activity": "5.10",
+          "type": "match",
+          "instruction": "Match each travel question to the right answer.",
+          "pairs": [
+            { "id": "s5_q10_p1", "left": "Can you tell me where the ticket office is?", "right": "It's straight ahead, on your right." },
+            { "id": "s5_q10_p2", "left": "What's the total?", "right": "That's fifteen pounds fifty, please." },
+            { "id": "s5_q10_p3", "left": "How long does the bus take?", "right": "About half an hour." }
+          ],
+          "audioText": "Can you tell me where the ticket office is? It's straight ahead, on your right. What's the total? That's fifteen pounds fifty, please. How long does the bus take? About half an hour.",
+          "voice": "female",
+          "zhHint": "1. 能告诉我售票处在哪吗？ 2. 一共多少钱？ 3. 坐公交车要多久？",
+          "feedback": "买单问总价直接说 What's the total?，问路直走是 straight ahead。"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "number": 6,
+      "title": "Stage 6 · Prepositions of Place & Time",
+      "zhTitle": "核心介词：时间、地点与常见搭配",
+      "levelTag": "A2 · 基础第 6 关",
+      "summary": "攻克最容易漏掉或用错的小词：in / on / at、behind / next to / below，以及 for / by 固定搭配。",
+      "questions": [
+        {
+          "id": "s6_q1",
+          "activity": "6.1",
+          "type": "choose",
+          "instruction": "Choose the right time preposition.",
+          "prompt": "Are you available ___ Saturday for dinner?",
+          "options": ["in", "on", "at"],
+          "answer": "on",
+          "audioText": "Are you available on Saturday for dinner?",
+          "voice": "female",
+          "zhHint": "你周六有空一起吃晚饭吗？",
+          "feedback": "具体到星期几或某一天，介词一律用 on（on Saturday / on Monday morning）。"
+        },
+        {
+          "id": "s6_q2",
+          "activity": "6.2",
+          "type": "choose",
+          "instruction": "Choose the right time preposition.",
+          "prompt": "The museum opens daily ___ 10:00 a.m.",
+          "options": ["in", "on", "at"],
+          "answer": "at",
+          "audioText": "The museum opens daily at ten a.m.",
+          "voice": "male",
+          "zhHint": "博物馆每天上午十点开门。",
+          "feedback": "具体几点钟前面永远用 at（at 10:00 a.m. / at noon / at night）。"
+        },
+        {
+          "id": "s6_q3",
+          "activity": "6.3",
+          "type": "pool",
+          "instruction": "Put the place words into the right space. (From Level 8 Checkpoint)",
+          "pool": ["behind", "next", "below"],
+          "sentences": [
+            { "before": "For the photo, tall people should stand ", "after": " the shorter ones.", "answer": "behind" },
+            { "before": "My office is ", "after": " to my manager's office.", "answer": "next" },
+            { "before": "From the plane, I looked down at the trees ", "after": ".", "answer": "below" }
+          ],
+          "audioText": "For the photo, tall people should stand behind the shorter ones. My office is next to my manager's office. From the plane, I looked down at the trees below.",
+          "voice": "female",
+          "zhHint": "1. 拍照时高个子应该站在矮个子后面。2. 我的办公室紧挨着经理办公室。3. 从飞机上我往下看下面的树。",
+          "feedback": "三个方位高频词：behind（在……后面）、next to（紧挨着）、below（在……下方）。"
+        },
+        {
+          "id": "s6_q4",
+          "activity": "6.4",
+          "type": "choose",
+          "instruction": "Choose the missing preposition.",
+          "prompt": "There wasn't enough space ___ twenty people in that room.",
+          "options": ["for", "at", "with"],
+          "answer": "for",
+          "audioText": "There wasn't enough space for twenty people in that room.",
+          "voice": "male",
+          "zhHint": "那个房间里没有足够二十个人待的空间。",
+          "feedback": "记住固定结构：enough + 名词 + for + 对象（不要漏掉介词 for）。"
+        },
+        {
+          "id": "s6_q5",
+          "activity": "6.5",
+          "type": "choose",
+          "instruction": "Choose the missing preposition.",
+          "prompt": "Unfortunately, we need to delay the delivery ___ three days.",
+          "options": ["in", "by", "on"],
+          "answer": "by",
+          "audioText": "Unfortunately, we need to delay the delivery by three days.",
+          "voice": "male",
+          "zhHint": "很遗憾，我们需要把交货期推迟三天。",
+          "feedback": "表示推迟/增长/减少“多少幅度”时，固定用介词 by（delay ... by three days）。"
+        },
+        {
+          "id": "s6_q6",
+          "activity": "6.6",
+          "type": "listen_choose",
+          "instruction": "Listen and choose where the shop is located.",
+          "prompt": "Where is the shop?",
+          "audioText": "The shop is inside the train station, right next to the ticket office.",
+          "voice": "female",
+          "options": [
+            "Inside the train station, next to the ticket office.",
+            "Outside the train station, across the street.",
+            "Inside the ticket office."
+          ],
+          "answer": "Inside the train station, next to the ticket office.",
+          "zhHint": "音频：商店在火车站里面，就在售票处旁边。",
+          "feedback": "辨音要点：inside the train station（车站内）+ next to（在旁边），不是在售票处里面。"
+        },
+        {
+          "id": "s6_q7",
+          "activity": "6.7",
+          "type": "order",
+          "boost": true,
+          "instruction": "Put the words in the right order.",
+          "words": ["Please", "don't", "stand", "behind", "me", "."],
+          "audioText": "Please don't stand behind me.",
+          "voice": "male",
+          "zhHint": "请不要站在我后面。",
+          "feedback": "礼貌劝阻别人不要做某事：Please don't + 动词原形。"
+        },
+        {
+          "id": "s6_q8",
+          "activity": "6.8",
+          "type": "choose",
+          "instruction": "Choose the correct preposition.",
+          "prompt": "The children are playing ___ the middle of the park.",
+          "options": ["in", "on", "at"],
+          "answer": "in",
+          "audioText": "The children are playing in the middle of the park.",
+          "voice": "female",
+          "zhHint": "孩子们正在公园中央玩耍。",
+          "feedback": "固定短语：in the middle of（在……正中间）。"
+        },
+        {
+          "id": "s6_q9",
+          "activity": "6.9",
+          "type": "order",
+          "boost": true,
+          "instruction": "Put the words in the right order.",
+          "words": ["Are", "you", "free", "on", "Saturday", "for", "dinner", "?"],
+          "audioText": "Are you free on Saturday for dinner?",
+          "voice": "female",
+          "zhHint": "你周六有空一起吃晚饭吗？（原 Level 8 真题同款！）",
+          "feedback": "约人吃饭万能句：Are you free + on + 星期 + for + 活动？"
+        },
+        {
+          "id": "s6_q10",
+          "activity": "6.10",
+          "type": "match",
+          "instruction": "Match each sentence beginning to the correct ending.",
+          "pairs": [
+            { "id": "s6_q10_p1", "left": "My birthday is", "right": "in October." },
+            { "id": "s6_q10_p2", "left": "The meeting starts", "right": "at nine o'clock." },
+            { "id": "s6_q10_p3", "left": "We are closed", "right": "on Sundays." }
+          ],
+          "audioText": "My birthday is in October. The meeting starts at nine o'clock. We are closed on Sundays.",
+          "voice": "male",
+          "zhHint": "1. 我的生日在十月。2. 会议九点开始。3. 我们周日休息。",
+          "feedback": "时间介词黄金法则：in + 月/年/季，on + 某天/星期，at + 具体钟点。"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "number": 7,
+      "title": "Stage 7 · Plans & Polite Requests",
+      "zhTitle": "聊计划与礼貌请求（going to / Could you）",
+      "levelTag": "A2+ · 基础第 7 关",
+      "summary": "学会自然地表达“打算做什么”（be going to / will），以及在工作和生活里礼貌提请求。",
+      "questions": [
+        {
+          "id": "s7_q1",
+          "activity": "7.1",
+          "type": "choose",
+          "instruction": "Choose the correct future plan form.",
+          "dialogue": [
+            { "speaker": "Marco", "text": "What are we ___ to do today?" },
+            { "speaker": "Aanya", "text": "Today, we are going to work on a new design." }
+          ],
+          "options": ["go", "going", "went"],
+          "answer": "going",
+          "audioText": "What are we going to do today? Today, we are going to work on a new design.",
+          "voice": "male",
+          "zhHint": "我们今天打算做什么？今天我们要做一个新设计。",
+          "feedback": "表示已经打算好的计划，用 be + going to + 动词原形。"
+        },
+        {
+          "id": "s7_q2",
+          "activity": "7.2",
+          "type": "choose",
+          "instruction": "Choose the correct verb form.",
+          "prompt": "We will try our best to ___ the order as soon as possible.",
+          "options": ["deliver", "delivery", "delivering"],
+          "answer": "deliver",
+          "audioText": "We will try our best to deliver the order as soon as possible.",
+          "voice": "male",
+          "zhHint": "我们会尽全力尽快交付这批订单。",
+          "feedback": "to 后面要接动词原形 deliver（交付）；delivery 是名词（交货）。"
+        },
+        {
+          "id": "s7_q3",
+          "activity": "7.3",
+          "type": "listen_choose",
+          "instruction": "Listen to the request and choose the most polite reply.",
+          "prompt": "Choose the best reply:",
+          "audioText": "Could you help me carry this box to the car, please?",
+          "voice": "female",
+          "options": [
+            "Of course, no problem at all!",
+            "Yes, I carried it last week.",
+            "No, I am going to the car."
+          ],
+          "answer": "Of course, no problem at all!",
+          "zhHint": "音频：请问你能帮我把这个箱子搬到车上吗？",
+          "feedback": "听到 Could you...? 礼貌请求帮忙时，最爽快的英式答应是 Of course, no problem at all! / Sure, happy to help!"
+        },
+        {
+          "id": "s7_q4",
+          "activity": "7.4",
+          "type": "order",
+          "boost": true,
+          "instruction": "Put the words in the right order.",
+          "words": ["Could", "you", "say", "that", "again", "please", "?"],
+          "audioText": "Could you say that again, please?",
+          "voice": "female",
+          "zhHint": "请问你能再说一遍吗？（没听清时救命第一句！）",
+          "feedback": "实战听不清别人说话时，千万别慌，直接脱口而出：Could you say that again, please?"
+        },
+        {
+          "id": "s7_q5",
+          "activity": "7.5",
+          "type": "choose",
+          "instruction": "Choose the polite phrase to order food or drinks.",
+          "prompt": "___ a cup of tea with milk, please.",
+          "options": ["I'd like", "I want to", "Give me"],
+          "answer": "I'd like",
+          "audioText": "I'd like a cup of tea with milk, please.",
+          "voice": "male",
+          "zhHint": "请给我来一杯加奶的红茶。",
+          "feedback": "在英国点单/提需求，用 I'd like... (I would like) 比 Give me 礼貌得多！"
+        },
+        {
+          "id": "s7_q6",
+          "activity": "7.6",
+          "type": "pool",
+          "instruction": "Put the words into the right space.",
+          "pool": ["as soon as", "Would you like", "I'll"],
+          "sentences": [
+            { "before": "", "after": " some more water?", "answer": "Would you like" },
+            { "before": "Don't worry, ", "after": " call you back in five minutes.", "answer": "I'll" },
+            { "before": "We will start ", "after": " the machines are ready.", "answer": "as soon as" }
+          ],
+          "audioText": "Would you like some more water? Don't worry, I'll call you back in five minutes. We will start as soon as the machines are ready.",
+          "voice": "female",
+          "zhHint": "1. 你还想喝点水吗？2. 别担心，我五分钟后回你电话。3. 机器一准备好我们就开工。",
+          "feedback": "礼貌询问用 Would you like...；当场承诺用 I'll...；一……就……用 as soon as。"
+        },
+        {
+          "id": "s7_q7",
+          "activity": "7.7",
+          "type": "choose",
+          "instruction": "Choose the correct sentence.",
+          "prompt": "I'm sorry, I don't understand. Could you speak ___?",
+          "options": ["a bit more slowly", "very fast", "slowly enough not"],
+          "answer": "a bit more slowly",
+          "audioText": "I'm sorry, I don't understand. Could you speak a bit more slowly?",
+          "voice": "female",
+          "zhHint": "不好意思我没听懂，您能说慢一点吗？（听不懂救命第二句！）",
+          "feedback": "背熟这句：Could you speak a bit more slowly?（对方语速太快时立刻能救场）。"
+        },
+        {
+          "id": "s7_q8",
+          "activity": "7.8",
+          "type": "listen_choose",
+          "instruction": "Listen and choose what they are going to do tomorrow.",
+          "prompt": "What is their plan for tomorrow?",
+          "audioText": "Today we're working in the office, and tomorrow we're going to visit the factory.",
+          "voice": "male",
+          "options": [
+            "They are going to visit the factory.",
+            "They are going to stay at home.",
+            "They visited the factory yesterday."
+          ],
+          "answer": "They are going to visit the factory.",
+          "zhHint": "音频：今天我们在办公室工作，明天我们打算去参观工厂。",
+          "feedback": "抓住时间标志词 tomorrow + going to visit the factory。"
+        },
+        {
+          "id": "s7_q9",
+          "activity": "7.9",
+          "type": "order",
+          "boost": true,
+          "instruction": "Put the words in the right order.",
+          "words": ["I", "look", "forward", "to", "seeing", "you", "."],
+          "audioText": "I look forward to seeing you.",
+          "voice": "male",
+          "zhHint": "期待见到你。",
+          "feedback": "超高频礼貌结尾：look forward to + 动词-ing（seeing / hearing）。"
+        },
+        {
+          "id": "s7_q10",
+          "activity": "7.10",
+          "type": "match",
+          "instruction": "Match each polite request to the right reply.",
+          "pairs": [
+            { "id": "s7_q10_p1", "left": "Do you have a minute?", "right": "Sure, come into my office." },
+            { "id": "s7_q10_p2", "left": "Would you like coffee or tea?", "right": "Tea, please. Thank you." },
+            { "id": "s7_q10_p3", "left": "Can I pay by card?", "right": "Yes, of course. Tap here." }
+          ],
+          "audioText": "Do you have a minute? Sure, come into my office. Would you like coffee or tea? Tea, please. Thank you. Can I pay by card? Yes, of course. Tap here.",
+          "voice": "female",
+          "zhHint": "1. 你有空聊一分钟吗？ 2. 你想喝咖啡还是茶？ 3. 我可以刷卡吗？",
+          "feedback": "这三组问答在职场和日常生活里几乎每天都会用到，建议全部大声跟读两遍！"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "number": 8,
+      "title": "Stage 8 · Level 8 Checkpoint & Bridge",
+      "zhTitle": "Level 8 综合通关 & 衔接 37–50 的桥梁",
+      "levelTag": "B1 衔接 · 基础收官关",
+      "summary": "精选你原有的 Level 8 Checkpoint 真题，掌握 everyone / somewhere、简单定语从句与情绪表达，通关后就能顺利进军 Unit 37–50！",
+      "questions": [
+        {
+          "id": "s8_q1",
+          "activity": "8.1",
+          "type": "choose",
+          "instruction": "Read the situation and choose the true sentence. (Level 8 Checkpoint)",
+          "prompt": "Yasuko invited 25 people to her party. All 25 came. Which sentence is true?",
+          "options": [
+            "Everyone came to Yasuko's party.",
+            "Someone came to Yasuko's party.",
+            "No one came to Yasuko's party."
+          ],
+          "answer": "Everyone came to Yasuko's party.",
+          "audioText": "Everyone came to Yasuko's party.",
+          "voice": "female",
+          "zhHint": "邀请了 25 人且 25 人全来了 → 每个人（Everyone）都来了。",
+          "feedback": "区分三个高频不定代词：everyone（所有人）、someone（某个人）、no one（没有人）。"
+        },
+        {
+          "id": "s8_q2",
+          "activity": "8.2",
+          "type": "choose",
+          "instruction": "Read the situation and choose the true sentence. (Level 8 Checkpoint)",
+          "prompt": "Chen can't find his mobile phone at home, so it must be in his office. Which sentence is true?",
+          "options": [
+            "His mobile phone is anywhere in his office.",
+            "His mobile phone is somewhere in his office.",
+            "His mobile phone is everywhere in his office."
+          ],
+          "answer": "His mobile phone is somewhere in his office.",
+          "audioText": "His mobile phone is somewhere in his office.",
+          "voice": "male",
+          "zhHint": "手机在家里找不到，肯定在办公室的某个地方（somewhere）。",
+          "feedback": "肯定句里表示“某个地方”用 somewhere；anywhere 常用于否定/疑问句；everywhere 是“到处”。"
+        },
+        {
+          "id": "s8_q3",
+          "activity": "8.3",
+          "type": "choose",
+          "instruction": "Choose the right connecting word.",
+          "prompt": "He's my friend ___ lives in New York.",
+          "options": ["who", "where", "what"],
+          "answer": "who",
+          "audioText": "He's my friend who lives in New York.",
+          "voice": "female",
+          "zhHint": "他就是我那位住在纽约的朋友。",
+          "feedback": "补充说明“人”的特征时，用关系代词 who（这是进入 Unit 37–50 长句最关键的桥梁！）。"
+        },
+        {
+          "id": "s8_q4",
+          "activity": "8.4",
+          "type": "listen_choose",
+          "instruction": "Listen carefully and choose the right meaning.",
+          "prompt": "How do his friends feel about him?",
+          "audioText": "Lots of people like you, but some of us are worried about you.",
+          "voice": "male",
+          "options": [
+            "Many people like him, but a few are worried about him.",
+            "Nobody likes him at work.",
+            "Everyone is angry with him."
+          ],
+          "answer": "Many people like him, but a few are worried about him.",
+          "zhHint": "音频：很多人都喜欢你，但我们当中有些人很担心你。",
+          "feedback": "记住搭配：be worried about someone（担心某人）。"
+        },
+        {
+          "id": "s8_q5",
+          "activity": "8.5",
+          "type": "order",
+          "boost": true,
+          "instruction": "Put the words in the right order.",
+          "words": ["Is", "that", "the", "game", "everyone", "is", "talking", "about", "?"],
+          "audioText": "Is that the game everyone is talking about?",
+          "voice": "female",
+          "zhHint": "那就是大家都在讨论的那款游戏吗？",
+          "feedback": "原 Level 8 经典长句！把 everyone is talking about 放在 the game 后面做修饰，口语极其地道。"
+        },
+        {
+          "id": "s8_q6",
+          "activity": "8.6",
+          "type": "pool",
+          "instruction": "Put the feeling words into the right space. (Bridge to Unit 38)",
+          "pool": ["pleased", "disappointed", "worried"],
+          "sentences": [
+            { "before": "I'm very ", "after": " with my progress this week.", "answer": "pleased" },
+            { "before": "We were ", "after": " when the trip was cancelled.", "answer": "disappointed" },
+            { "before": "Don't be ", "after": " about the exam — you're ready!", "answer": "worried" }
+          ],
+          "audioText": "I'm very pleased with my progress this week. We were disappointed when the trip was cancelled. Don't be worried about the exam, you're ready!",
+          "voice": "female",
+          "zhHint": "1. 我对自己这周的进步非常满意。2. 旅行取消时我们很失望。3. 别担心考试，你准备好了！",
+          "feedback": "提前打通 Unit 38 核心句型：be pleased with（满意）、be disappointed（失望）、be worried about（担心）。"
+        },
+        {
+          "id": "s8_q7",
+          "activity": "8.7",
+          "type": "choose",
+          "instruction": "Choose the right phrase for clarifying meaning. (Bridge to Unit 38)",
+          "dialogue": [
+            { "speaker": "Marco", "text": "So, do you mean we have to finish by Friday?" },
+            { "speaker": "Todd", "text": "That's exactly what ___!" }
+          ],
+          "options": ["I mean", "is the point", "we do"],
+          "answer": "I mean",
+          "audioText": "So, do you mean we have to finish by Friday? That's exactly what I mean!",
+          "voice": "male",
+          "zhHint": "那么，你的意思是我们必须在周五前做完？我正是这个意思！",
+          "feedback": "恭喜！这正是你之前在 Unit 38 错过的经典句，现在已经完全掌握：That's exactly what I mean!"
+        },
+        {
+          "id": "s8_q8",
+          "activity": "8.8",
+          "type": "listen_choose",
+          "instruction": "Listen and choose the best reply.",
+          "prompt": "How should you reply to this sentence?",
+          "audioText": "My head hurts a bit today, so I think I'll go home early.",
+          "voice": "female",
+          "options": [
+            "Oh dear, I hope you feel better soon!",
+            "Congratulations! That's wonderful news.",
+            "Turn right at the end of the hall."
+          ],
+          "answer": "Oh dear, I hope you feel better soon!",
+          "zhHint": "音频：我今天有点头疼，我想早点回家。",
+          "feedback": "听到别人生病或不舒服（My head hurts），最温暖地道的英式关心是：Oh dear, I hope you feel better soon!"
+        },
+        {
+          "id": "s8_q9",
+          "activity": "8.9",
+          "type": "order",
+          "boost": true,
+          "instruction": "Put the words in the right order.",
+          "words": ["It", "was", "too", "loud", "to", "hear", "anyone", "."],
+          "audioText": "It was too loud to hear anyone.",
+          "voice": "male",
+          "zhHint": "当时太吵了，根本听不见任何人说话。",
+          "feedback": "基础稳了之后，too + 形容词 + to do（太……而不能……）是不是一眼就能拼出来啦！"
+        },
+        {
+          "id": "s8_q10",
+          "activity": "8.10",
+          "type": "match",
+          "instruction": "Final Challenge! Match each everyday expression to its meaning.",
+          "pairs": [
+            { "id": "s8_q10_p1", "left": "I can't stand noisy places.", "right": "I really hate noisy places." },
+            { "id": "s8_q10_p2", "left": "I'm very fond of tea.", "right": "I really like tea." },
+            { "id": "s8_q10_p3", "left": "Talking to him is pointless.", "right": "There is no use talking to him." }
+          ],
+          "audioText": "I can't stand noisy places. I'm very fond of tea. Talking to him is pointless.",
+          "voice": "female",
+          "zhHint": "1. 我受不了吵闹的地方。 2. 我非常喜欢茶。 3. 跟他说毫无意义。",
+          "feedback": "🎉 通关基础 8 关！你已经掌握了迈向 Unit 37–50 的全部核心基本功！"
+        }
+      ]
+    }
+  ]
+}
